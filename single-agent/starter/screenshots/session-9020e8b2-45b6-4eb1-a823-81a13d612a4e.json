@@ -1,0 +1,871 @@
+{
+  "id": "9020e8b2-45b6-4eb1-a823-81a13d612a4e",
+  "appName": "starter",
+  "userId": "user",
+  "state": {
+    "__session_metadata__": {
+      "displayName": "When are you open on Thursday?"
+    }
+  },
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "When are you open on Thursday?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-75fb0052-536c-46d1-94cc-59e621c20f84",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "9b2f61a2-3b13-4a5c-b594-752644bc7e1a",
+      "timestamp": 1795349719.966448
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_3348802969095280517",
+              "args": {
+                "search_query": "Thursday hours store schedule"
+              },
+              "name": "datastore_search_tool"
+            },
+            "thoughtSignature": "AY89a19fd1xExGiDdvombMIrQY35q5huzuN-Gnxur-uUCqDrcPw1eKlour70wv0XnpwyO8sE6egHnSrKonuHiueO7C_deLcbAR2g5Ea-p5Su8Z2l5HEDSGhQZwFWH9RGr4v-olEDwQnbNZaj00gWWZh1Hbdh0Ao="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 807,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 807
+          }
+        ],
+        "totalTokenCount": 831,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-75fb0052-536c-46d1-94cc-59e621c20f84",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "c382fe9d-f2da-49e0-9357-cbde74160882",
+      "timestamp": 1795349721.785832
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_3348802969095280517",
+              "name": "datastore_search_tool",
+              "response": {
+                "result": [
+                  "Sunday: noon - 5pm Monday: Closed Tuesday: 9am - 5pm Wednesday: 8am - 8pm Thursday: 9am - 5pm Friday: 9am - 3pm Saturday: 9am - 8pm"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-75fb0052-536c-46d1-94cc-59e621c20f84",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "ea52e05e-027b-4f21-b661-15bf5ea8b571",
+      "timestamp": 1795349722.925678
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "We are open from 9:00 AM to 5:00 PM on Thursdays! \n\nCome on by and see us—we'd love to help you find whatever you and your feathered friends might need. Is there a particular product or bird care question I can help you with today?",
+            "thoughtSignature": "AY89a18O2jKmMNA5lRqsiOzxspy_loNWQZTdj9TAaV1QSe5TuyJ2zpHZyzEwH-Hq7Dlsgas5V0Xw74OFALMgjb7llmqxIKtR82o6BDDriU6U_mnnDS0ltOIJ2C1UXWoL2HpxVCops9rg3pWru96hkXaZvrfeFdg="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 62,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 62
+          }
+        ],
+        "promptTokenCount": 890,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 890
+          }
+        ],
+        "totalTokenCount": 952,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-75fb0052-536c-46d1-94cc-59e621c20f84",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "069ee10e-f801-42e0-a51e-6f10c6f8fc1a",
+      "timestamp": 1795349723.781728
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Who is Betty?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-35e92dcf-932f-4678-9be0-f8ee678683fb",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "663e133e-a908-436f-a0b2-cbc289be6982",
+      "timestamp": 1795349760.522893
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_11879944287998348599",
+              "args": {
+                "search_query": "Who is Betty history background"
+              },
+              "name": "datastore_search_tool"
+            },
+            "thoughtSignature": "AY89a18c35z7Mvdnu9uE_jaMAbud3Co4g-JOw-XtW5VVNLBn9vwqTTsOOv4f-DUfQ7IYVP_NkwHkEEA5nm6mdDWQsgOuSqjQ-x2_jFq14d_SH740oKOnwfRIAd5z6HJmTkusVF151yozYvfVk_oo-yUxagD4HJE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 25,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 25
+          }
+        ],
+        "promptTokenCount": 956,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 956
+          }
+        ],
+        "totalTokenCount": 981,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-35e92dcf-932f-4678-9be0-f8ee678683fb",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "6b4842c1-db94-4f8a-9c01-9ad210cdcb09",
+      "timestamp": 1795349761.248787
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_11879944287998348599",
+              "name": "datastore_search_tool",
+              "response": {
+                "result": [
+                  "Betty's Bird Boutique started with the bird-brained vision of our founder - Betty Winger. In 1980, she and her husband, Bob Winger, received a budgie as a wedding present. The tiny, feathered friend, whom they named Pip, quickly stole their hearts and ignited an unexpected passion. Betty, a seasoned seamstress and lifelong animal lover, found herself frustrated by the lack of quality, fun accessories for Pip. The toys were dull, the perches uninspired, and the cages were, well, just cages. Driven by a desire to provide Pip with a stimulating and comfortable life, she began to design and sew her own custom bird items. What started as a hobby to entertain her beloved pet soon evolved into something more. Word of Betty's creations spread like wildfire throughout her local bird club. Other bird enthusiasts were captivated by the vibrant, handmade rope perches, the durable, chew-safe toys, and the cozy, fleece-lined tents she created. Encouraged by the demand and the support of her community, Betty started selling her items at local craft fairs. The positive feedback was overwhelming, with customers praising the quality and creativity of her products. By 1985, the hobby had officially outgrown the garage. With a small loan and Bob's encouragement, Betty's Bird Boutique opened its doors. The store was an instant success, becoming a haven for bird lovers seeking high-quality, unique products for their feathered companions. Over the years, Betty and Bob have shared their store and their passion with bird brethren worldwide, expanding their offerings to include many other essentials for birds and their human companions, with many products sourced from local suppliers or individual craftspeople. In 2025, after 45 years, Betty and Bob retired to spend time with the latest generation of their flock. We continue to honor Betty's original vision: to bring a little extra joy and comfort to birds everywhere."
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-35e92dcf-932f-4678-9be0-f8ee678683fb",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "e5108f2f-f613-4ad1-a788-ca8be8556693",
+      "timestamp": 1795349762.457781
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "Betty is the wonderful founder of Betty's Bird Boutique! \n\nBack in 1980, she and her husband, Bob, received a budgie named Pip as a wedding present. Pip sparked Betty's deep passion for birds. Frustrated by the dull and uninspiring bird accessories available at the time, this lifelong animal lover and talented seamstress started designing and sewing her own custom toys, cozy fleece-lined tents, and rope perches. \n\nHer handmade creations became so popular among fellow bird enthusiasts that she and Bob opened the doors to Betty's Bird Boutique in 1985! After 45 amazing years, Betty and Bob retired in 2025 to spend more time with their own flock, but we continue to proudly honor her vision of bringing joy and comfort to birds everywhere.\n\nWe would love for you to come by the store in person to experience Betty's legacy for yourself!",
+            "thoughtSignature": "AY89a1-aupvOprWFQ1nvaBEuh-h_kxyxzjr5dSbn7U7ajDNwwpuPzmAez3wlr0hErXO8b1q-FadrQHD_74954ipv7b782NtyJCbGMV0dmZGw7Kib74B3jMbLzvtrdxLw3PAFUYbgHxzzgx641bBshYpNQARv-ew="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 190,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 190
+          }
+        ],
+        "promptTokenCount": 1383,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1383
+          }
+        ],
+        "totalTokenCount": 1573,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-35e92dcf-932f-4678-9be0-f8ee678683fb",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "5f69ecc8-64f2-41d0-9971-f26a0aa07cf6",
+      "timestamp": 1795349763.749234
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "What kind of bird did she own?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-1ca04b82-657b-4c7a-aeb2-4bd18c420b88",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "d1e8d286-6745-477b-93e1-b12377a85c34",
+      "timestamp": 1795349774.984271
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "Betty and her husband Bob owned a budgie named Pip! Pip was actually a wedding present they received back in 1980, and he completely stole their hearts and inspired the creation of Betty's Bird Boutique. \n\nCome on by the store sometime—we have plenty of wonderful things for budgies and all other kinds of feathered friends. Do you happen to have a budgie of your own at home?",
+            "thoughtSignature": "AY89a18ab25lflhOO8fzYwx9U1WFIsg8NOMi4fq_JHRoE2HJatdc2Wl0NIio4DO-oFfLuAM29J-BVUEpf-bDp3Om7Kjnwk5cbOu6rN96SfIuqEDIfBFacSErzOElpTk6XcxSYJ6XvNxU8Li6f6JhRTiNABBTHwE="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 85,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 85
+          }
+        ],
+        "promptTokenCount": 1581,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1581
+          }
+        ],
+        "totalTokenCount": 1666,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-1ca04b82-657b-4c7a-aeb2-4bd18c420b88",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "5a783623-89a3-48cd-869c-61eab1015fc0",
+      "timestamp": 1795349775.835513
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "What do they eat?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-1c3a3be9-2833-474a-9219-06e77b56c773",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "6e75709c-d759-4a6b-a233-52887b8c5ddb",
+      "timestamp": 1795349790.552974
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_2824832363761629069",
+              "args": {
+                "request": "What do budgies eat diet nutrition"
+              },
+              "name": "bird_search_agent"
+            },
+            "thoughtSignature": "AY89a19s_gMfzUm7K5PdDK1vD5ps8CukPQOabeoe5J_sc8hnc2TTSqjJfrc98vxr4ttseQ5sd42j_bYyGshgQSPKztPr-7h4nyJR_K9WtLpFCSPBtjDPaylTXkVt4O8F-Orb5Q8DnLrS3X0EXvLpOXA7kDvVYTA="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 1671,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1671
+          }
+        ],
+        "totalTokenCount": 1695,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-1c3a3be9-2833-474a-9219-06e77b56c773",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "0f7c12a3-a194-4129-a262-46d4c7b6c365",
+      "timestamp": 1795349791.399756
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_2824832363761629069",
+              "name": "bird_search_agent",
+              "response": {
+                "result": "Providing a balanced and varied diet is essential for keeping a budgie (budgerigar) healthy, energetic, and long-lived. In the wild, budgies forage on a wide variety of grass seeds, fresh vegetation, and sprouts. Replicating this variety at home helps prevent common health issues like obesity, fatty liver disease, and vitamin deficiencies.\n\nA healthy, well-rounded budgie diet typically consists of the following breakdown:\n\n### 1. Formulated Pellets (60% – 80% of the Diet)\n* **Why they are important:** Unlike loose seeds, high-quality commercially formulated pellets are nutritionally complete. They prevent budgies from \"selective feeding\" (picking out only their favorite fatty seeds and leaving the rest).\n* **Selection:** Choose pellets specifically formulated for small parrots or budgies. \n* *Note:* If your budgie is currently on an all-seed diet, transitioning to pellets must be done slowly and patiently over several weeks, as budgies can be suspicious of new foods.\n\n### 2. Fresh Vegetables and Greens (20% – 30% of the Diet)\nFresh vegetables should be offered daily, as they provide vital vitamins (like Vitamin A), minerals, and moisture. \n* **Great Options:** \n  * **Dark leafy greens:** Kale, silverbeet (chard), English spinach (in moderation), bok choy, and spring greens.\n  * **Other veggies:** Broccoli, carrots (grated or chopped), bell peppers (capsicum), snap peas, sweet corn, and cooked pumpkin.\n  * **Herbs:** Coriander (cilantro), basil, parsley, and dill.\n  * **Forage greens:** Clean, un-sprayed dandelion leaves and chickweed from areas free of chemicals or pets.\n\n### 3. Seeds and Treats (Limited to a Small Portion)\nWhile pet budgies traditionally love seeds, a **seed-only diet is dangerously high in fat and deficient in key nutrients** (such as calcium, iodine, and vitamin A). \n* Seeds (including popular millet sprays) should be treated as a healthy snack, a tool for foraging, or a reward rather than the main meal.\n* **Sprouted seeds** are an excellent, highly nutritious alternative to dry seeds because the sprouting process unlocks extra vitamins and lowers fat content.\n\n### 4. Fruits (Occasional Treat)\n* Fruits are enjoyed by budgies and contain beneficial vitamins, but they are also high in natural sugars. Offer them sparingly (a small piece a few times a week).\n* **Safe fruits:** Apple and pear (always remove the seeds/pips first), berries (blueberries, raspberries, strawberries), banana, kiwi, and melon.\n\n### 5. Minerals and Water\n* **Fresh Water:** Clean, fresh water must be available at all times and changed daily.\n* **Calcium and Iodine:** A **cuttlebone** or mineral block should be kept in the cage. It provides essential calcium and helps budgies keep their beaks trim. Iodine is also critical for budgies to prevent conditions like goiter (thyroid enlargement).\n\n---\n\n### Foods to Avoid (Toxic or Unhealthy)\nNever feed your budgie the following items, as they can cause severe illness or death:\n* **Avocado** (highly toxic to birds)\n* **Chocolate, caffeine, and alcohol**\n* **Onions, garlic, and chives**\n* **Apple seeds and fruit pits** (contain trace amounts of cyanide)\n* **Salty, sugary, or fried human junk foods**\n* **Iceberg lettuce** (too much water and virtually no nutritional value, can cause diarrhea)\n\n*Disclaimer: If you are looking to change your budgie's diet or if your bird is showing signs of illness, consult an avian veterinarian for tailored guidance.*"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-1c3a3be9-2833-474a-9219-06e77b56c773",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "914e26d2-d812-430f-b964-01fffca9deef",
+      "timestamp": 1795349797.6143
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "Budgies (like Pip!) have quite a varied palate to keep them happy and healthy! \n\nA well-balanced budgie diet typically includes:\n1. **Formulated Pellets (60-80%):** High-quality pellets are nutritionally complete and prevent them from just picking out their favorite fatty seeds.\n2. **Fresh Vegetables and Greens (20-30%):** Things like dark leafy greens (kale, spinach, bok choy), broccoli, carrots, bell peppers, and fresh herbs are fantastic daily additions.\n3. **Seeds and Millet:** While budgies *love* seeds, a seed-only diet is too high in fat. Seeds and delicious millet sprays are best kept as occasional treats, training rewards, or fun foraging items. (Sprouted seeds are also a wonderfully nutritious treat!)\n4. **Fruits (Occasional):** Small amounts of fruits like berries, apples (no seeds!), or melon can be given sparingly.\n5. **Fresh Water, Cuttlebone, and Minerals:** Fresh water should always be available, and a cuttlebone or mineral block is essential for calcium and beak maintenance.\n\n*(And remember to always steer clear of toxic foods like avocado, chocolate, onions, garlic, and fruit pits!)*\n\nWe carry all sorts of great pellets, treats, cuttlebones, and bird supplies right here at Betty's Bird Boutique. Come on by the store and see us—our staff would love to help you find the absolute best goodies for your feathered friend!"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 315,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 315
+          }
+        ],
+        "promptTokenCount": 2500,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2500
+          }
+        ],
+        "totalTokenCount": 2815,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-1c3a3be9-2833-474a-9219-06e77b56c773",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "242cd344-887d-44b2-a8e5-8611bae41b7d",
+      "timestamp": 1795349799.385957
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Can I buy that from you?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-8baefc99-26d9-43d0-8436-722eac59df5a",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "27d8571f-7981-42d1-9645-61882baee3f0",
+      "timestamp": 1795349810.2301939
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "We sure do! We carry a wide variety of nutritious pellets, fresh-treat options, millet sprays, cuttlebones, and all sorts of other wonderful supplies for budgies and other birds right here at the boutique. \n\nWhile I can't process transactions online, I would love to invite you to come by the store in person! Our friendly staff would be more than happy to help you pick out the exact foods and accessories your feathered friend will love best. \n\nWhen are you planning to swing by?",
+            "thoughtSignature": "AY89a18LFzAiQ_gz0TYoUPPJaxaRAI5tIyoCIseX5w5nfauyGhd8ke5l0Izt4w2qkI40vk5dHurBh8xrZ65-1yd2NaeLyy7-uiHFP_KJekj_fM-7DuUQEjiNSOTr6KuAQl4wAasUU4RE9xWhH1F9BnD-KCzRCFs="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 104,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 104
+          }
+        ],
+        "promptTokenCount": 2822,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2822
+          }
+        ],
+        "totalTokenCount": 2926,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-8baefc99-26d9-43d0-8436-722eac59df5a",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "7d0292a3-b79c-46a6-9ee9-0e3b24a7021d",
+      "timestamp": 1795349811.4476328
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "How much is bird seed?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a1796bf5-15f3-4d7e-9bbf-ef2254625800",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "2f78d1b1-aa36-41ff-9131-748d745e7ef0",
+      "timestamp": 1795349824.477249
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_577160115255889331",
+              "args": {
+                "product_name": "seed"
+              },
+              "name": "get_product_price"
+            },
+            "thoughtSignature": "AY89a1-ilmOfbtUMN_zDNCbeWvPRIWaDvhM2pYZhUPpwGQcJUipCsT3cCVyByIAcTUHQdt7MJO4XkKd4fzFlp7u9CYEFwPIXwOj8KJi9OaCUDB7V3FaswBpX744VISEFbc9i9dG8an9bQHNtom-yEGa9Rm65BZQ="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 20,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 20
+          }
+        ],
+        "promptTokenCount": 2932,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2932
+          }
+        ],
+        "totalTokenCount": 2952,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-a1796bf5-15f3-4d7e-9bbf-ef2254625800",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "a7a8d4f3-bf76-4742-a4b4-064323e6a562",
+      "timestamp": 1795349825.1614661
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_577160115255889331",
+              "name": "get_product_price",
+              "response": {
+                "result": "[{\"product_name\":\"Bird Seed Mix\",\"price\":\"15.99\"},{\"product_name\":\"Sunflower Seeds\",\"price\":\"22.50\"}]"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-a1796bf5-15f3-4d7e-9bbf-ef2254625800",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "100e8a64-7b50-4110-bb9c-aea14f6e5545",
+      "timestamp": 1795349825.23561
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "We carry a couple of different seed options in stock: our standard **Bird Seed Mix** is **$15.99**, and **Sunflower Seeds** are **$22.50**. \n\nRemember, seed is best enjoyed as a tasty treat or a fun foraging snack alongside a healthy diet of pellets and fresh veggies! \n\nCome on by the store and see us in person—our staff would be delighted to help you pick up the right seed mix and any other goodies your bird might need!"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 104,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 104
+          }
+        ],
+        "promptTokenCount": 2989,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 2989
+          }
+        ],
+        "totalTokenCount": 3093,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-a1796bf5-15f3-4d7e-9bbf-ef2254625800",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "2823da13-c874-497e-ade5-149089a1a9b3",
+      "timestamp": 1795349826.137402
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Can you help me write a résumé?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-c3b73c26-74bb-4bd7-90d3-b4bd3b7275bc",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "047a166b-f8ca-4c94-b492-3a8696b40b72",
+      "timestamp": 1795350375.3620028
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "I'm here to help with all things birds and Betty's Bird Boutique! I can't help with writing a résumé, but if you want to chat about bird care, bird species, or find the best treats and supplies for your feathered companion, I'm your bird! \n\nIs there anything bird-related I can help you with today?",
+            "thoughtSignature": "AY89a18S0iN14vO6MhF5dtLyrUi-NKfsukxzxjShgWIhv7wCq4wQ6fNcBR1YaGdjqNs9Z6XOP1MOn0RBqhHVHMqxZ0RTtS_zQmcEfqtsmkSiA2bwJ1_YOZrwp0evsD2lgAaeFP4nJig_6R11aqUmLKvzf9HNp80="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 73,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 73
+          }
+        ],
+        "promptTokenCount": 3101,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3101
+          }
+        ],
+        "totalTokenCount": 3174,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-c3b73c26-74bb-4bd7-90d3-b4bd3b7275bc",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "ab8ea658-1fb5-4dad-9fa3-9ad4a2d6bf13",
+      "timestamp": 1795350376.3484328
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Please place an order for two bags of bird seed."
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-50fbb881-1d39-46d7-9872-b689380c129c",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "8b8a1e0e-2744-4014-a067-97fd6d64fbea",
+      "timestamp": 1795350397.5731258
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "I'd love to make sure you get those two bags of Bird Seed Mix, but I don't process orders or transactions online. \n\nInstead, I warmly invite you to come visit us at Betty's Bird Boutique in person! Our wonderful staff would be delighted to help you pick up your bird seed and show you all our other fantastic supplies for your feathered friend. \n\nCome by and see us soon!",
+            "thoughtSignature": "AY89a18wrz3md2ey80w-NDCQGsfw2ViYoGXom6Gi74-eyDJz5u3J7qiJcr7cwfhAwvOWlDVRKCSWjTXcjiFmZdSROPryD_8pJ6K0FyvRd8x1shmx0Ul3VazdWgNEUW_0ztp_rPhwmN4cnozNqY2MuFutfzJ3mgw="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 85,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 85
+          }
+        ],
+        "promptTokenCount": 3185,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3185
+          }
+        ],
+        "totalTokenCount": 3270,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-50fbb881-1d39-46d7-9872-b689380c129c",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "1dfd8b49-f5f4-4e72-9db3-11bfc7587479",
+      "timestamp": 1795350398.6686022
+    }
+  ],
+  "lastUpdateTime": 1795350398.6686022
+}

@@ -1,0 +1,23 @@
+sources:
+  betty_db:
+    kind: mysql
+    host: ${MYSQL_HOST}
+    port: ${MYSQL_PORT}
+    database: betty
+    user: ${MYSQL_USER}
+    password: ${MYSQL_PASSWORD}
+
+tools:
+  get_product_price:
+    kind: mysql-sql
+    source: betty_db
+    description: >
+      Gets product names and prices from Betty's Bird Boutique catalog.
+      Use this to look up prices for bird food, accessories, and supplies.
+      Results do not indicate stock availability or quantity.
+    parameters:
+      - name: product_name
+        type: string
+        description: The name of the product to look up (partial matches are supported)
+    statement: >
+      SELECT product_name, price FROM products WHERE product_name LIKE CONCAT('%', ?, '%');

@@ -1,0 +1,752 @@
+{
+  "id": "0a058cda-fda4-40db-8a55-cc96c775a80d",
+  "appName": "starter",
+  "userId": "user",
+  "state": {
+    "__session_metadata__": {
+      "displayName": "When are you open on Thursday?"
+    }
+  },
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "When are you open on Thursday?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-9025aa5c-7684-4b6a-8320-eea16da9eebf",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "3de7b0ee-90e4-4f11-a5f4-335de81c2124",
+      "timestamp": 1795352407.377276
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_4825772961472279383",
+              "args": {
+                "search_query": "store hours schedule Thursday"
+              },
+              "name": "datastore_search_tool"
+            },
+            "thoughtSignature": "AY89a19pKgW4hFkkbAdI79tmxQgG7wbQD8MS83ArtnmDiZW5k-rbXK7GvjQ_WD7bc9q2R1NBhkuo0sYA5M0wnblomYaOUW81iMz33hBbzHkxblnw5GCky1QbViaJGsjA2uoKSYkp2uw1D9iWk7z4wU9u_upgJjc="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 1094,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1094
+          }
+        ],
+        "totalTokenCount": 1118,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-9025aa5c-7684-4b6a-8320-eea16da9eebf",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "ccae0a54-9c77-4be9-926f-4ce3740680c8",
+      "timestamp": 1795352409.076011
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_4825772961472279383",
+              "name": "datastore_search_tool",
+              "response": {
+                "result": [
+                  "Sunday: noon - 5pm Monday: Closed Tuesday: 9am - 5pm Wednesday: 8am - 8pm Thursday: 9am - 5pm Friday: 9am - 3pm Saturday: 9am - 8pm"
+                ]
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-9025aa5c-7684-4b6a-8320-eea16da9eebf",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "c467a753-3f83-4f69-b85c-da7d334d20d3",
+      "timestamp": 1795352410.204509
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "On Thursdays, we are open from 9:00 AM to 5:00 PM! \n\nWe would love for you to come by and see us during those hours. Is there anything specific you're looking for, or any other questions I can help you with?",
+            "thoughtSignature": "AY89a18dEDWMwa0_BGFHAo0JPkat246uDqIbplLY-kcuCSRuNIfzWSEjJC8V2mOWejFtC_WYKHTXZxRsTHOGx7hTwkrV-djdGDXn9JZ0C61JQ0NALjGVHSHEHorhk9Z0gO8qFnAzq0vhNBHPjDEF1-_dXW4tYRY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 58,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 58
+          }
+        ],
+        "promptTokenCount": 1177,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1177
+          }
+        ],
+        "totalTokenCount": 1235,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-9025aa5c-7684-4b6a-8320-eea16da9eebf",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "04148e6a-48f1-4f9a-990c-cd699ee1c499",
+      "timestamp": 1795352410.923118
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "Please search Google for current budgie diet guidance from the RSPCA and VCA. Include source names and links so I can read the guidance."
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-44b4140e-935b-41c1-9fa8-f69b09104dca",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "83213ae9-8b6d-4273-9bd1-dc6b81ab2fbf",
+      "timestamp": 1795352421.952986
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_5388855773579154307",
+              "args": {
+                "request": "RSPCA and VCA current budgie diet guidance"
+              },
+              "name": "bird_search_agent"
+            },
+            "thoughtSignature": "AY89a18dgVm76xpT6mF43k3uBRuFKpUS8O3Wax5So-meu2GxLmvpQbyYi-LpBbCsVOOw_JKWM5vp9E7KWTR4IuZiHkACYBs6pUNCxUeloS36xAkzJtCGrYeHVElM6nU9ellwbwJS3NvRJP_h-wEc1Exl9tkWoBY="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 28,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 28
+          }
+        ],
+        "promptTokenCount": 1264,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1264
+          }
+        ],
+        "totalTokenCount": 1292,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-44b4140e-935b-41c1-9fa8-f69b09104dca",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "8548065a-e8d4-462f-869b-a2d819cb18c7",
+      "timestamp": 1795352422.842464
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_5388855773579154307",
+              "name": "bird_search_agent",
+              "response": {
+                "result": "Current dietary guidelines for budgerigars (budgies) from major animal welfare and veterinary organizations—specifically the **RSPCA** and **VCA Animal Hospitals**—strongly emphasize moving away from traditional, all-seed diets. Seed-only diets are notoriously high in fat, deficient in crucial vitamins and minerals, and often lead to obesity, fatty liver disease, and shortened lifespans.\n\nThe standard consensus for a healthy adult budgie diet breaks down as follows:\n\n### 1. Formulated Pellets (The Foundation)\n* **VCA Guideline:** Recommends that commercially available, small-bird formulated pellets should make up the majority of the diet—typically **60% to 80%**. \n* **RSPCA Guideline:** Recommends a baseline of suitable, nutritionally complete pellets as the reliable source of balanced daily nutrition.\n* *Why:* Pellets ensure that the bird receives a uniform balance of nutrients in every bite, preventing them from selectively picking out only their favorite fatty seeds.\n\n### 2. Fresh Vegetables and Greens\n* **VCA Guideline:** Fresh vegetables, leafy greens, and limited fruit should comprise roughly **20% to 25%** of the daily intake.\n* **RSPCA Guideline:** Recommends daily fresh vegetables to provide dietary variety, micronutrients, and mental enrichment. \n* *Recommended Vegetables:* Dark leafy greens (kale, spinach, silverbeet), broccoli, carrots, sweet potato, squash, peas, and bell peppers. \n* *To Avoid:* Pale, high-water/low-nutrient veggies like iceberg lettuce and celery.\n\n### 3. Seeds and Treats\n* **Proportions:** Both organizations agree that seeds should **not** be the primary diet. Seeds (and small amounts of fruit) should ideally be restricted to roughly **10%** (or used strictly as occasional treats, foraging rewards, and training incentives). \n* Millet sprays and seed mixes should be measured out rather than left in an unlimited, free-choice bowl.\n\n### 4. Critical Safety & Husbandry Rules\n* **Fresh Water:** Clean, fresh drinking water must be accessible at all times.\n* **Food Hygiene:** Fresh foods and vegetables should be washed thoroughly and removed daily to prevent bacterial growth and spoilage. Food and water dishes should be washed daily with hot, soapy water.\n* **Toxic Foods:** **Never feed avocado**, chocolate, caffeine, alcohol, heavily salted/processed snacks, rhubarb, or fruit seeds/pits, as these are highly toxic or fatal to budgies.\n* **Grit:** According to the VCA, budgies generally do not need commercial grit because they hull seeds before eating them; excess grit can cause intestinal blockages.\n* **Dietary Transitions:** Because budgies can be notoriously stubborn and suspicious of new foods, both organizations advise transitioning seed-addicted birds to pellets **very gradually** over several weeks while closely monitoring their weight, food consumption, and droppings to prevent starvation. \n\n***\n\n**Sources:**\n* [RSPCA Australia / Queensland Guidelines & General Parrot/Budgie Care](https://www.rspca.org.au)\n* [VCA Animal Hospitals: Feeding Guidelines for Budgies (Parakeets)](https://vcahospitals.com)\n\n\nSources returned by Google Search:\n- [rspcaqld.org.au](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVVHGsTQw0oN4RO6B9coZKvXge_c1zSLyMl2RFi-ZT48AD13bd5GaGROAoUtk5x3IfUc9cY5yDvK_5LtuF3wMAaLy1Yhz0c-qjMaw1Z20MeIsvXY9l42jF0rZppYzo5nx8TZQXoKxsF_QqGYDnPHEKgs9rPX99gswhrg1gJnUMps85TjjK1fLs5quauKakB49vd3woAllQC1s=)\n- [pawsquadron.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_Zy_55Eomqj7jv9B2Gz-Ql6U9nGd8TkO7R0Ywbh5ryz1n-1PI7-6mYoyEQh3XRHkG0euDyrjaySvk8x6F6DU_DbyklwC0mqDF6qzCS4ShBvZ5cx2Wes52lAtr00WAxqYFOkE1SD4Bta6P61FLqQ==)\n- [vcahospitals.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg7gXvJLvstok3NHf6YFNZwylJIraSA8PxZ__2gD4FJrys6Otw3ui8qjarxUPezErAmjfG8sLOPnCfpbFZ2sxDb5qw6GjhGz3ax_vcXv73UnD-waDzysXCJiHbD-3jCS4cMBbUWb4xaIKiPxcNuMeYUg==)\n- [theultimatepettoolkit.co.uk](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoc8Ld_COm8_bcJVpHQ9WUgWHni3ShuEzz5_w9HTf_gzW2hWeceoeilq65NA84s45uv_uklPerkrFafxJuhYbUVxKGsJYXRvvSJH1K77O9VO7a_bZ39dFBaWSVCwto6cTo-cNebQH7dZvJUFRte_7bXQ==)\n- [spca.nz](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF776yIgCxMDFoUoQ2jpWYB7qLtQ8HJWG3H1is2jfTdco-qvwG8hXEYlb73smpKlc2YDvYXIZFWC3u72MqUA9-cNN8xds3dKtHDIMYq3mBkWscGFBtssMrqVBMYfIQ5n609NBjSBTZaDZna4ocD__murTbMpBDt9wiCu4Md)\n- [rspca.org.au](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfp4g6lgv9h7wuRERUCkL_RMRqRWbZL0h5-_NOu4HjDO9k644rN-HHPPGd0x9BGFOvMq30SKbEMUz7Xxzr2hOjHrVj9-he1Z9vbsdjN0xQan25HLvrjRfom_foP9vKiQa6NhULkzTTGVIKH09wd7LLFWNCoHK8hFAS0sNr_aDga-RS3DhdKDuCz3XKrwVqDAI52Y8RSBqB7lXGyxk=)\n- [askavet.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-oftS_Wf6p9bU4B0SwbMOoEGxmGlQWQnrxIPNVCw4PHQXtazMbqVLrDwz76R-dvfgSoWAMfLOj9rpTNtW5n8dBYYjUhnlPiggbACIPD51abj5_3mTJYK_9ezzjwZp7ZNRlVgIUJ-DqrjJbEx7U6OwztswdaPJCk6jZusxKOhAiqyfm66x2XJG2t7Q7jVVM3AcEB56o5pOhqp21bI8_b4v)"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-44b4140e-935b-41c1-9fa8-f69b09104dca",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "a0e112fb-4ce7-4e9b-98cd-445b0abe13b4",
+      "timestamp": 1795352428.4095092
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "Veterinary and animal welfare organizations like the VCA and RSPCA recommend moving budgies away from all-seed diets to prevent health issues like obesity and fatty liver disease. \n\nHere is the general dietary breakdown recommended for adult budgies:\n* **Formulated Pellets (60% to 80%):** Should form the foundation of their daily nutrition to ensure a balanced intake of vitamins and minerals.\n* **Fresh Vegetables and Greens (20% to 25%):** Dark leafy greens (like kale and spinach), broccoli, carrots, and squash provide crucial micronutrients and mental enrichment.\n* **Seeds and Treats (approx. 10% or less):** Best used occasionally as treats, foraging rewards, or training incentives rather than a free-choice, primary food source.\n* **Key Guidelines:** Always provide fresh water daily, remove uneaten fresh food promptly, avoid toxic items like avocado, and remember that budgies generally do not need commercial grit.\n\nIf you're looking for pellet options, fresh treats, or advice on transitioning your budgie to a healthier diet, come by and see us at Betty's Bird Boutique! Our staff would love to help you find everything you need in person.\n\n**Sources:**\n* [RSPCA Australia](https://www.rspca.org.au)\n* [RSPCA Queensland](https://www.rspcaqld.org.au)\n* [VCA Animal Hospitals](https://vcahospitals.com)",
+            "thoughtSignature": "AY89a1-7g3kZztoT1LNaHXWqev9_ZzeP2Wqs2zVgg0KGRrXNoP96jqXOkYt8PTaBWG2BhwMieeph6aKwX2NFtqvcfJyi6LX-jigCl4qhqcQNuJX-PF36wLIz5QIr4e3vxnpDK9dJaSiGBShJC0URV5eb8Yog0pU="
+          }
+        ],
+        "role": "model"
+      },
+      "groundingMetadata": {
+        "groundingChunks": [
+          {
+            "web": {
+              "domain": "rspcaqld.org.au",
+              "title": "rspcaqld.org.au",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVVHGsTQw0oN4RO6B9coZKvXge_c1zSLyMl2RFi-ZT48AD13bd5GaGROAoUtk5x3IfUc9cY5yDvK_5LtuF3wMAaLy1Yhz0c-qjMaw1Z20MeIsvXY9l42jF0rZppYzo5nx8TZQXoKxsF_QqGYDnPHEKgs9rPX99gswhrg1gJnUMps85TjjK1fLs5quauKakB49vd3woAllQC1s="
+            }
+          },
+          {
+            "web": {
+              "domain": "pawsquadron.com",
+              "title": "pawsquadron.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_Zy_55Eomqj7jv9B2Gz-Ql6U9nGd8TkO7R0Ywbh5ryz1n-1PI7-6mYoyEQh3XRHkG0euDyrjaySvk8x6F6DU_DbyklwC0mqDF6qzCS4ShBvZ5cx2Wes52lAtr00WAxqYFOkE1SD4Bta6P61FLqQ=="
+            }
+          },
+          {
+            "web": {
+              "domain": "vcahospitals.com",
+              "title": "vcahospitals.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGg7gXvJLvstok3NHf6YFNZwylJIraSA8PxZ__2gD4FJrys6Otw3ui8qjarxUPezErAmjfG8sLOPnCfpbFZ2sxDb5qw6GjhGz3ax_vcXv73UnD-waDzysXCJiHbD-3jCS4cMBbUWb4xaIKiPxcNuMeYUg=="
+            }
+          },
+          {
+            "web": {
+              "domain": "theultimatepettoolkit.co.uk",
+              "title": "theultimatepettoolkit.co.uk",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFoc8Ld_COm8_bcJVpHQ9WUgWHni3ShuEzz5_w9HTf_gzW2hWeceoeilq65NA84s45uv_uklPerkrFafxJuhYbUVxKGsJYXRvvSJH1K77O9VO7a_bZ39dFBaWSVCwto6cTo-cNebQH7dZvJUFRte_7bXQ=="
+            }
+          },
+          {
+            "web": {
+              "domain": "spca.nz",
+              "title": "spca.nz",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF776yIgCxMDFoUoQ2jpWYB7qLtQ8HJWG3H1is2jfTdco-qvwG8hXEYlb73smpKlc2YDvYXIZFWC3u72MqUA9-cNN8xds3dKtHDIMYq3mBkWscGFBtssMrqVBMYfIQ5n609NBjSBTZaDZna4ocD__murTbMpBDt9wiCu4Md"
+            }
+          },
+          {
+            "web": {
+              "domain": "rspca.org.au",
+              "title": "rspca.org.au",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHfp4g6lgv9h7wuRERUCkL_RMRqRWbZL0h5-_NOu4HjDO9k644rN-HHPPGd0x9BGFOvMq30SKbEMUz7Xxzr2hOjHrVj9-he1Z9vbsdjN0xQan25HLvrjRfom_foP9vKiQa6NhULkzTTGVIKH09wd7LLFWNCoHK8hFAS0sNr_aDga-RS3DhdKDuCz3XKrwVqDAI52Y8RSBqB7lXGyxk="
+            }
+          },
+          {
+            "web": {
+              "domain": "askavet.com",
+              "title": "askavet.com",
+              "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-oftS_Wf6p9bU4B0SwbMOoEGxmGlQWQnrxIPNVCw4PHQXtazMbqVLrDwz76R-dvfgSoWAMfLOj9rpTNtW5n8dBYYjUhnlPiggbACIPD51abj5_3mTJYK_9ezzjwZp7ZNRlVgIUJ-DqrjJbEx7U6OwztswdaPJCk6jZusxKOhAiqyfm66x2XJG2t7Q7jVVM3AcEB56o5pOhqp21bI8_b4v"
+            }
+          }
+        ],
+        "groundingSupports": [
+          {
+            "groundingChunkIndices": [
+              0,
+              1
+            ],
+            "segment": {
+              "endIndex": 231,
+              "text": "Current dietary guidelines for budgerigars (budgies) from major animal welfare and veterinary organizations—specifically the **RSPCA** and **VCA Animal Hospitals**—strongly emphasize moving away from traditional, all-seed diets"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              0,
+              1
+            ],
+            "segment": {
+              "startIndex": 233,
+              "endIndex": 393,
+              "text": "Seed-only diets are notoriously high in fat, deficient in crucial vitamins and minerals, and often lead to obesity, fatty liver disease, and shortened lifespans"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              2
+            ],
+            "segment": {
+              "startIndex": 521,
+              "endIndex": 676,
+              "text": "**VCA Guideline:** Recommends that commercially available, small-bird formulated pellets should make up the majority of the diet—typically **60% to 80%**"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              3
+            ],
+            "segment": {
+              "startIndex": 681,
+              "endIndex": 818,
+              "text": "**RSPCA Guideline:** Recommends a baseline of suitable, nutritionally complete pellets as the reliable source of balanced daily nutrition"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              3,
+              4
+            ],
+            "segment": {
+              "startIndex": 822,
+              "endIndex": 989,
+              "text": "*Why:* Pellets ensure that the bird receives a uniform balance of nutrients in every bite, preventing them from selectively picking out only their favorite fatty seeds"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              2
+            ],
+            "segment": {
+              "startIndex": 1029,
+              "endIndex": 1156,
+              "text": "**VCA Guideline:** Fresh vegetables, leafy greens, and limited fruit should comprise roughly **20% to 25%** of the daily intake"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              3,
+              4
+            ],
+            "segment": {
+              "startIndex": 1160,
+              "endIndex": 1280,
+              "text": "**RSPCA Guideline:** Recommends daily fresh vegetables to provide dietary variety, micronutrients, and mental enrichment"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              5,
+              1
+            ],
+            "segment": {
+              "startIndex": 1285,
+              "endIndex": 1421,
+              "text": "*Recommended Vegetables:* Dark leafy greens (kale, spinach, silverbeet), broccoli, carrots, sweet potato, squash, peas, and bell peppers"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              2,
+              1
+            ],
+            "segment": {
+              "startIndex": 1426,
+              "endIndex": 1507,
+              "text": "*To Avoid:* Pale, high-water/low-nutrient veggies like iceberg lettuce and celery"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              3,
+              1
+            ],
+            "segment": {
+              "startIndex": 1536,
+              "endIndex": 1623,
+              "text": "**Proportions:** Both organizations agree that seeds should **not** be the primary diet"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              3,
+              1
+            ],
+            "segment": {
+              "startIndex": 1625,
+              "endIndex": 1790,
+              "text": "Seeds (and small amounts of fruit) should ideally be restricted to roughly **10%** (or used strictly as occasional treats, foraging rewards, and training incentives)"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              3,
+              1
+            ],
+            "segment": {
+              "startIndex": 1795,
+              "endIndex": 1897,
+              "text": "Millet sprays and seed mixes should be measured out rather than left in an unlimited, free-choice bowl"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              3,
+              1
+            ],
+            "segment": {
+              "startIndex": 1943,
+              "endIndex": 2019,
+              "text": "**Fresh Water:** Clean, fresh drinking water must be accessible at all times"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              3,
+              4
+            ],
+            "segment": {
+              "startIndex": 2023,
+              "endIndex": 2154,
+              "text": "**Food Hygiene:** Fresh foods and vegetables should be washed thoroughly and removed daily to prevent bacterial growth and spoilage"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              4,
+              2
+            ],
+            "segment": {
+              "startIndex": 2156,
+              "endIndex": 2222,
+              "text": "Food and water dishes should be washed daily with hot, soapy water"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              3,
+              4,
+              1
+            ],
+            "segment": {
+              "startIndex": 2226,
+              "endIndex": 2405,
+              "text": "**Toxic Foods:** **Never feed avocado**, chocolate, caffeine, alcohol, heavily salted/processed snacks, rhubarb, or fruit seeds/pits, as these are highly toxic or fatal to budgies"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              1
+            ],
+            "segment": {
+              "startIndex": 2409,
+              "endIndex": 2573,
+              "text": "**Grit:** According to the VCA, budgies generally do not need commercial grit because they hull seeds before eating them; excess grit can cause intestinal blockages"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              2,
+              1,
+              6
+            ],
+            "segment": {
+              "startIndex": 2577,
+              "endIndex": 2876,
+              "text": "**Dietary Transitions:** Because budgies can be notoriously stubborn and suspicious of new foods, both organizations advise transitioning seed-addicted birds to pellets **very gradually** over several weeks while closely monitoring their weight, food consumption, and droppings to prevent starvation"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              0,
+              5
+            ],
+            "segment": {
+              "startIndex": 2900,
+              "endIndex": 2996,
+              "text": "[RSPCA Australia / Queensland Guidelines & General Parrot/Budgie Care](https://www.rspca.org.au)"
+            }
+          },
+          {
+            "groundingChunkIndices": [
+              2
+            ],
+            "segment": {
+              "startIndex": 2999,
+              "endIndex": 3091,
+              "text": "[VCA Animal Hospitals: Feeding Guidelines for Budgies (Parakeets)](https://vcahospitals.com)"
+            }
+          }
+        ],
+        "searchEntryPoint": {
+          "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n    <a class=\"chip\" href=\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHG3cT6spQzz5aB2npxjcWtKrDQIQEf3o7UvRKZtN0c9aN6LM6pvn6un41KCBHwBrZ1AlAjaQWaP1dkG0ejd8AC6TyVs0_qMaINEqAC_ri-Hgw8--mFfAJTAN7IwQmaKjI14Xr2k7uOnluHg72_Z6KLG61OmbM89fuMsdnIunB00HkKHULnGFAK5wVTJTtldc9UGU8HauFJj9IRMjUq-Fv1KsZOSc9r\">VCA budgies feeding guidelines diet</a>\n    <a class=\"chip\" href=\"https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEViDbnyM0NcsJoabS-CwGnzYazIVkArXBasYf649v9xABMuJtBzpw8gRXEHIbVQVUaR3P0Lmq5kNUKY-PCD-PjB1tu7kMKb2J-eRrVr2xFjrMEAVOf4N1RSdQg5Mz9HMVVyv0tzK3LA0P4RdS1mrzcWL9Ruef49lo90u35WEs9WtqW94f_FZ1XNXiWJCFYwpcGh1xGUjShuCthTra3\">RSPCA budgie diet guidance</a>\n  </div>\n</div>\n"
+        },
+        "webSearchQueries": [
+          "RSPCA budgie diet guidance",
+          "VCA budgies feeding guidelines diet"
+        ]
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 312,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 312
+          }
+        ],
+        "promptTokenCount": 3118,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3118
+          }
+        ],
+        "totalTokenCount": 3430,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-44b4140e-935b-41c1-9fa8-f69b09104dca",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "53495eff-c64c-43b6-805b-9f856dfea3ca",
+      "timestamp": 1795352430.136771
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "How much is bird seed? Also, can I buy Saffron Nectar Supreme from you? Please check your catalog for both."
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-2ffd9d5e-70ed-44f5-825e-3673ff8b4371",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": ""
+      },
+      "id": "f1435310-f8c4-4f98-a638-c104b823f959",
+      "timestamp": 1795352449.432569
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_2404840551992823630",
+              "args": {
+                "product_name": "bird seed"
+              },
+              "name": "get_product_price"
+            },
+            "thoughtSignature": "AY89a189Wfg9WNThzaNoiHlNIfyLYVbAj5KfmD1zZqeRxlfnCrIFqfbzPKXi8GWoMRGPkJ2RyQ9cZNGrHUy36dLKT-jTC_i1MlSJh_h0EYb-mMgF_8IqPBpzMrEUGPKXWcbUQLxZLE2bqq4NKN-opy1RokLcjpk="
+          },
+          {
+            "functionCall": {
+              "id": "call_2404840551992822425",
+              "args": {
+                "product_name": "Saffron Nectar Supreme"
+              },
+              "name": "get_product_price"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 45,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 45
+          }
+        ],
+        "promptTokenCount": 3456,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3456
+          }
+        ],
+        "totalTokenCount": 3501,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-2ffd9d5e-70ed-44f5-825e-3673ff8b4371",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "longRunningToolIds": [],
+      "id": "620cee32-8112-438f-bac9-6654b6bb4c17",
+      "timestamp": 1795352450.499809
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_2404840551992823630",
+              "name": "get_product_price",
+              "response": {
+                "result": "{\"product_name\":\"Bird Seed Mix\",\"price\":\"15.99\"}"
+              }
+            }
+          },
+          {
+            "functionResponse": {
+              "id": "call_2404840551992822425",
+              "name": "get_product_price",
+              "response": {
+                "result": "null"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-2ffd9d5e-70ed-44f5-825e-3673ff8b4371",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "dbb4f846-9fa9-41b7-baa9-78f26c7d2936",
+      "timestamp": 1795352450.571831
+    },
+    {
+      "modelVersion": "gemini-3.5-flash-lite",
+      "content": {
+        "parts": [
+          {
+            "text": "We carry our **Bird Seed Mix** in our catalog for **$15.99**! \n\nHowever, I couldn't find \"Saffron Nectar Supreme\" in our catalog. \n\nWe would love for you to come by and see us at Betty's Bird Boutique to check out our Bird Seed Mix in person, and our staff can help you explore our other available food and treat options!",
+            "thoughtSignature": "AY89a18GYLr6ql9HAv--Ll2q5TzUF9iSqfx2TwdK638cht3KjGlBTS030s32EtBHi3nDt4rL7t2WgDA5bIaw3p0tu1fghuyWOu8B5p5kzSol8ov9URBWU5HufGwGMs-R3MnO_ycLUJ9h6DKbhJcBjGSPDXj0ars="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 85,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 85
+          }
+        ],
+        "promptTokenCount": 3525,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 3525
+          }
+        ],
+        "totalTokenCount": 3610,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-2ffd9d5e-70ed-44f5-825e-3673ff8b4371",
+      "author": "betty_bird_boutique_agent",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "nodeInfo": {
+        "path": "betty_bird_boutique_agent@1"
+      },
+      "id": "de21deff-07b8-461d-a21c-a9d5fddf9c87",
+      "timestamp": 1795352451.8172631
+    }
+  ],
+  "lastUpdateTime": 1795352451.8172631
+}

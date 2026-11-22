@@ -1,0 +1,4 @@
+google-adk==2.15.0
+google-cloud-discoveryengine==0.20.7
+toolbox-core==1.4.0
+python-dotenv[cli]==1.2.4
