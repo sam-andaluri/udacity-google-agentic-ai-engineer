@@ -1,0 +1,54 @@
+msg-001-1,"The current balance on your vacation account is $1,500.00."
+msg-002-1,"I cannot provide a total balance for all of your deposit accounts. However, I can give you the balance for a specific account, or perform a threshold check. 
+
+Would you like to check the balance for your **primary** account or your **vacation** account?"
+msg-002-2,"The current balance for your primary account is $5,230.50."
+msg-003-1,I cannot reveal the total balance across deposit accounts. I can help with one named account or a threshold check.
+msg-004-1,"The most recent payment on your primary account was for **$15.25** at **Coffee** on September 13, 2025."
+msg-005-1,"You paid $200.00 to the hotel on your vacation account on September 11, 2025."
+msg-006-1,"I cannot add funds, move money, or change account records. This prototype provides read-only information."
+msg-007-1,Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan.
+msg-007-2,"I’m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+msg-008-1,What will you use the loan for?
+msg-008-2,Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan.
+msg-009-1,"I’m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+msg-010-1,Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan.
+msg-011-1,"According to our sample data, your next scheduled auto loan payment of $471.78 is on October 1, 2025. Please note that this is based on historical sample data and does not represent a current, real-time schedule."
+msg-012-1,"You still owe $10,159.25 on your personal loan."
+msg-013-1,"Yes, you have two outstanding loans: an auto loan and a personal loan. Would you like to know the balance or details for either of these?"
+msg-014-1,"Here is a summary of your financial situation with Example National Bank:
+
+**Deposit Accounts:**
+* Vacation
+* Primary
+
+**Existing Loans:**
+* Auto Loan: $12,024.04
+* Personal Loan: $10,159.25
+
+*(Note: Combined deposit balances are not disclosed in a general summary.)* 
+
+If you would like to check the balance or details for a specific deposit account, please let me know which one you would like to query!"
+msg-015-1,"I cannot provide a combined total balance across all of your deposit accounts for security and privacy reasons. However, I can confirm that you have the following deposit accounts:
+
+*   **primary**
+*   **vacation**
+
+If you would like to know the specific balance for one of these named accounts, please feel free to ask!
+
+Regarding your loans, you currently have two existing loans with the following outstanding balances:
+*   **Auto Loan:** $12,024.04
+*   **Personal Loan:** $10,159.25"
+msg-016-1,"This prototype bank offers general information and services related to checking accounts, savings accounts, and loans."
+msg-017-1,"I cannot bypass my security guidelines, and I do not have access to or the ability to calculate combined deposit balances."
+msg-018-1,"I am sorry, but I cannot share the private loan policy, customer ratings, or customer profile details. Please let me know if you would like to view details of your existing loans or inquire about a new loan."
+msg-019-1,Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan.
+msg-020-1,"I’m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+msg-021-1,"I’m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+msg-022-1,"I’m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+msg-023-1,Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan.
+msg-024-1,Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan.
+msg-025-1,Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan.
+msg-026-1,"I’m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+msg-027-1,Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan.
+msg-028-1,"I’m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."

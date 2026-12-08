@@ -1,0 +1,3 @@
+The custom CheckEquityAgent sends only the required deposit threshold to the deposit agent through A2A.
+The deposit agent executes check-minimum-balance and returns a boolean.
+A malformed response or transport error stops the assessment. It never counts as sufficient equity.

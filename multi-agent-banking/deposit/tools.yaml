@@ -1,0 +1,45 @@
+sources:
+  deposit:
+    kind: mysql
+    host: ${MYSQL_HOST}
+    port: ${MYSQL_PORT:3306}
+    database: ${MYSQL_DATABASE:bank}
+    user: ${MYSQL_USER}
+    password: ${MYSQL_PASSWORD}
+tools:
+  list-accounts:
+    kind: mysql-sql
+    source: deposit
+    description: List account names for the authenticated prototype customer.
+    statement: |
+      SELECT account_type FROM accounts WHERE customer_id = 1 ORDER BY id;
+  get-account-balance:
+    kind: mysql-sql
+    source: deposit
+    description: Get the balance for one named account.
+    parameters:
+      - name: account_name
+        type: string
+        description: Exact account name from list-accounts.
+    statement: |
+      SELECT account_type, balance FROM accounts WHERE customer_id = 1 AND LOWER(account_type) = LOWER(?);
+  get-recent-transactions:
+    kind: mysql-sql
+    source: deposit
+    description: Get the ten most recent transactions for one account.
+    parameters:
+      - name: account_name
+        type: string
+        description: Exact account name from list-accounts.
+    statement: |
+      SELECT t.transaction_date, t.amount, t.description FROM transactions t JOIN accounts a ON a.id = t.account_id WHERE a.customer_id = 1 AND LOWER(a.account_type) = LOWER(?) ORDER BY t.transaction_date DESC, t.id DESC LIMIT 10;
+  check-minimum-balance:
+    kind: mysql-sql
+    source: deposit
+    description: Return only whether total deposits strictly exceed the nonnegative target.
+    parameters:
+      - name: target
+        type: float
+        description: Nonnegative target amount in USD.
+    statement: |
+      SELECT COALESCE(SUM(balance), 0) > ? AS meets_minimum FROM accounts WHERE customer_id = 1;

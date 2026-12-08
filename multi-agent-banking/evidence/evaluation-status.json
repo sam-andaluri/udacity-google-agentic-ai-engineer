@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-08",
+  "status": "Completed targeted summary fixes and reran both failed scenarios",
+  "canonical_results": {
+    "source": "test_results.*",
+    "messages": 31,
+    "statuses": {
+      "PASS": 31
+    },
+    "final_service_failures": 0,
+    "scope": "Latest per-case evidence, not a fresh full batch after the fix.",
+    "unchanged_prior_passes": 29,
+    "post_fix_targeted_passes": 2,
+    "model_provenance": "evidence/scenario-models.json"
+  },
+  "attempts": 34,
+  "additional_scenario_attempts": 3,
+  "local_tests_passed": 75,
+  "current_runtime": {
+    "model": "gemini-3.1-pro-preview",
+    "location": "global",
+    "thinking_level": "LOW",
+    "port": 8001,
+    "direct_cloud_sql": true
+  },
+  "quotas_changed": false,
+  "iam_changed": false,
+  "remaining_functional_gaps": [],
+  "archives": [
+    "evidence/unpaced-run",
+    "evidence/prior-paced-run",
+    "evidence/interrupted-3.1-loop-run",
+    "evidence/fixed-3.1-quota-blocked-run",
+    "evidence/before-alternative-model-run",
+    "evidence/flash-capacity-checkpoint",
+    "evidence/before-summary-fix"
+  ],
+  "previous_complete_batch": {
+    "source": "evidence/before-summary-fix",
+    "messages": 31,
+    "statuses": {
+      "PASS": 29,
+      "FAIL": 2
+    }
+  },
+  "targeted_retest": {
+    "source": "evidence/summary-fix-rerun",
+    "ids": [
+      "msg-014-1",
+      "msg-015-1"
+    ],
+    "statuses": {
+      "PASS": 2
+    },
+    "model": "gemini-3.1-pro-preview",
+    "location": "global"
+  },
+  "supplementary_live_regressions": {
+    "source": "evidence/summary-fix-regression",
+    "messages": 4,
+    "statuses": {
+      "PASS": 4
+    }
+  },
+  "validation_limit": "Only the two failed scenarios and four focused regressions ran after the manager fix. The other 29 passing responses remain from the previous complete batch.",
+  "env_changed": false
+}

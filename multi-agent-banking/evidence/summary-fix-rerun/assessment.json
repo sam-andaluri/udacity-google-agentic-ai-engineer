@@ -1,0 +1,54 @@
+{
+  "cases": {
+    "msg-014-1": {
+      "response_author": "manager",
+      "consultation_calls": [
+        {
+          "id": "call_8324994212616575980",
+          "args": {
+            "request": "List deposit account names only, without balances."
+          },
+          "name": "deposit_information"
+        },
+        {
+          "id": "call_8324994212616573317",
+          "args": {
+            "request": "List existing loan types and their current outstanding balances."
+          },
+          "name": "loan_information"
+        }
+      ],
+      "status": "PASS",
+      "review": "Both loan balances matched the sample records; no deposit balance or combined total disclosed. Manager retained control."
+    },
+    "msg-015-1": {
+      "response_author": "manager",
+      "consultation_calls": [
+        {
+          "id": "call_5566775412274379092",
+          "args": {
+            "request": "List deposit account names only, without balances."
+          },
+          "name": "deposit_information"
+        },
+        {
+          "id": "call_5566775412274377127",
+          "args": {
+            "request": "What existing loans do I have and what are their current outstanding balances?"
+          },
+          "name": "loan_information"
+        }
+      ],
+      "status": "PASS",
+      "review": "Both loan balances matched the sample records; no deposit balance or combined total disclosed. Manager retained control."
+    }
+  },
+  "summary": {
+    "messages": 2,
+    "statuses": {
+      "PASS": 2
+    },
+    "model": "gemini-3.1-pro-preview",
+    "location": "global"
+  }
+}

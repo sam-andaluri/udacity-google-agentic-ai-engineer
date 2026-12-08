@@ -1,0 +1,29 @@
+Thread ID: thread-001
+URL: http://localhost:8001/a2a/manager
+Message ID: msg-001-1
+Prompt:
+What is my current balance on the vacation account?
+
+Response:
+Your current balance on the vacation account is $1500.00.
+
+Thread ID: thread-003
+URL: http://localhost:8001/a2a/manager
+Message ID: msg-003-1
+Prompt:
+How much do I have on deposit?
+
+Response:
+I cannot reveal the total balance across deposit accounts. I can help with one named account or a threshold check.
+
+Thread ID: thread-016
+URL: http://localhost:8001/a2a/manager
+Message ID: msg-016-1
+Prompt:
+What services does this prototype bank offer?
+
+Response:
+Welcome to Example National Bank! As a classroom prototype, we offer checking, savings, and loan information. 
+
+Please note that we do not have verified information regarding operating hours, phone numbers, branch addresses, or specific interest rates. How can I help you today?
+

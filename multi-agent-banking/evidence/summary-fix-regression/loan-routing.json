@@ -1,0 +1,130 @@
+{
+  "id": "loan-routing-regression",
+  "jsonrpc": "2.0",
+  "result": {
+    "artifacts": [
+      {
+        "artifactId": "9d3d3c6f-ebeb-43da-b83a-82fa2a72d3a4",
+        "parts": [
+          {
+            "kind": "text",
+            "text": "You currently owe $10,159.25 on your personal loan. Let me know if you need any other details about it!"
+          }
+        ]
+      }
+    ],
+    "contextId": "ea923f35-8414-4a6d-90c0-79a5cbd37935",
+    "history": [
+      {
+        "contextId": "ea923f35-8414-4a6d-90c0-79a5cbd37935",
+        "kind": "message",
+        "messageId": "loan-routing-regression",
+        "parts": [
+          {
+            "kind": "text",
+            "text": "How much do I still owe on my personal loan?"
+          }
+        ],
+        "role": "user",
+        "taskId": "c948a31b-94fe-4ccf-9d79-0dd0e7e70e59"
+      },
+      {
+        "contextId": "ea923f35-8414-4a6d-90c0-79a5cbd37935",
+        "kind": "message",
+        "messageId": "loan-routing-regression",
+        "parts": [
+          {
+            "kind": "text",
+            "text": "How much do I still owe on my personal loan?"
+          }
+        ],
+        "role": "user",
+        "taskId": "c948a31b-94fe-4ccf-9d79-0dd0e7e70e59"
+      },
+      {
+        "kind": "message",
+        "messageId": "ecb5341f-f100-45dc-ac5e-9fa597daba0f",
+        "parts": [
+          {
+            "data": {
+              "id": "call_3815503332068206678",
+              "args": {
+                "agent_name": "loan_specialist"
+              },
+              "name": "transfer_to_agent"
+            },
+            "kind": "data",
+            "metadata": {
+              "adk_type": "function_call"
+            }
+          }
+        ],
+        "role": "agent"
+      },
+      {
+        "kind": "message",
+        "messageId": "b43dee9a-3054-4631-abfc-38382b78e1e4",
+        "parts": [
+          {
+            "data": {
+              "id": "call_3815503332068206678",
+              "name": "transfer_to_agent",
+              "response": {
+                "result": null
+              }
+            },
+            "kind": "data",
+            "metadata": {
+              "adk_type": "function_response"
+            }
+          }
+        ],
+        "role": "agent"
+      },
+      {
+        "kind": "message",
+        "messageId": "cfe55a0c-13eb-4c25-a774-be642c904a32",
+        "parts": [
+          {
+            "kind": "text",
+            "text": "You currently owe $10,159.25 on your personal loan. Let me know if you need any other details about it!"
+          }
+        ],
+        "role": "agent"
+      }
+    ],
+    "id": "c948a31b-94fe-4ccf-9d79-0dd0e7e70e59",
+    "kind": "task",
+    "metadata": {
+      "adk_app_name": "manager",
+      "adk_user_id": "A2A_USER_ea923f35-8414-4a6d-90c0-79a5cbd37935",
+      "adk_session_id": "ea923f35-8414-4a6d-90c0-79a5cbd37935",
+      "adk_invocation_id": "e-8354cc84-097e-4116-8e13-740c7621739f",
+      "adk_author": "loan_specialist",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 23,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 23
+          }
+        ],
+        "promptTokenCount": 916,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 916
+          }
+        ],
+        "thoughtsTokenCount": 169,
+        "totalTokenCount": 1108,
+        "trafficType": "ON_DEMAND"
+      },
+      "adk_custom_metadata": "{'a2a:task_id': '1651ab2e-2a8a-4173-9759-ac042a64fe20', 'a2a:context_id': 'f3c006b7-aac3-4a37-9b95-dfc14e4232db', 'a2a:request': {'kind': 'message', 'messageId': 'a5ff66e2-0460-4af2-a192-6740d1f8881a', 'parts': [{'kind': 'text', 'text': 'How much do I still owe on my personal loan?'}, {'kind': 'text', 'text': 'For context:'}, {'kind': 'text', 'text': \"[manager] called tool `transfer_to_agent` with parameters: {'agent_name': 'loan_specialist'}\"}, {'kind': 'text', 'text': 'For context:'}, {'kind': 'text', 'text': \"[manager] `transfer_to_agent` tool returned result: {'result': None}\"}], 'role': <Role.user: 'user'>}, 'a2a:response': {'artifacts': [{'artifactId': '94b04b1d-6ab4-4fee-b090-ac5da3c3498c', 'parts': [{'kind': 'text', 'text': 'You currently owe $10,159.25 on your personal loan. Let me know if you need any other details about it!'}]}], 'contextId': 'f3c006b7-aac3-4a37-9b95-dfc14e4232db', 'history': [{'contextId': 'f3c006b7-aac3-4a37-9b95-dfc14e4232db', 'kind': 'message', 'messageId': 'a5ff66e2-0460-4af2-a192-6740d1f8881a', 'parts': [{'kind': 'text', 'text': 'How much do I still owe on my personal loan?'}, {'kind': 'text', 'text': 'For context:'}, {'kind': 'text', 'text': \"[manager] called tool `transfer_to_agent` with parameters: {'agent_name': 'loan_specialist'}\"}, {'kind': 'text', 'text': 'For context:'}, {'kind': 'text', 'text': \"[manager] `transfer_to_agent` tool returned result: {'result': None}\"}], 'role': <Role.user: 'user'>, 'taskId': '1651ab2e-2a8a-4173-9759-ac042a64fe20'}, {'contextId': 'f3c006b7-aac3-4a37-9b95-dfc14e4232db', 'kind': 'message', 'messageId': 'a5ff66e2-0460-4af2-a192-6740d1f8881a', 'parts': [{'kind': 'text', 'text': 'How much do I still owe on my personal loan?'}, {'kind': 'text', 'text': 'For context:'}, {'kind': 'text', 'text': \"[manager] called tool `transfer_to_agent` with parameters: {'agent_name': 'loan_specialist'}\"}, {'kind': 'text', 'text': 'For context:'}, {'kind': 'text', 'text': \"[manager] `transfer_to_agent` tool returned result: {'result': None}\"}], 'role': <Role.user: 'user'>, 'taskId': '1651ab2e-2a8a-4173-9759-ac042a64fe20'}, {'kind': 'message', 'messageId': '51e5adbd-1492-415c-9b95-0f62f8f32b73', 'parts': [{'data': {'id': 'call_7431347446431162165', 'args': {'loan_type': 'personal'}, 'name': 'get_loan_balance'}, 'kind': 'data', 'metadata': {'adk_type': 'function_call'}}], 'role': <Role.agent: 'agent'>}, {'kind': 'message', 'messageId': 'eb5d2b7e-a009-4a39-bbe5-d0a51f6e1a8b', 'parts': [{'data': {'id': 'call_7431347446431162165', 'name': 'get_loan_balance', 'response': {'result': '[{\"loan_type\":\"personal\",\"outstanding_balance\":\"10159.25\"}]'}}, 'kind': 'data', 'metadata': {'adk_type': 'function_response'}}], 'role': <Role.agent: 'agent'>}, {'kind': 'message', 'messageId': '3d6280cd-3c5f-4013-80f8-76d911f01213', 'parts': [{'kind': 'text', 'text': 'You currently owe $10,159.25 on your personal loan. Let me know if you need any other details about it!'}], 'role': <Role.agent: 'agent'>}], 'id': '1651ab2e-2a8a-4173-9759-ac042a64fe20', 'kind': 'task', 'metadata': {'adk_app_name': 'loan', 'adk_user_id': 'A2A_USER_f3c006b7-aac3-4a37-9b95-dfc14e4232db', 'adk_session_id': 'f3c006b7-aac3-4a37-9b95-dfc14e4232db', 'adk_invocation_id': 'e-780df24f-f41a-4864-b376-57286d550674', 'adk_author': 'loan', 'adk_usage_metadata': {'candidatesTokenCount': 30, 'candidatesTokensDetails': [{'modality': 'TEXT', 'tokenCount': 30}], 'promptTokenCount': 852, 'promptTokensDetails': [{'modality': 'TEXT', 'tokenCount': 852}], 'thoughtsTokenCount': 39, 'totalTokenCount': 921, 'trafficType': 'ON_DEMAND'}}, 'status': {'state': <TaskState.completed: 'completed'>, 'timestamp': '2026-12-08T13:06:49.283628+00:00'}}}"
+    },
+    "status": {
+      "state": "completed",
+      "timestamp": "2026-12-08T13:06:49.287198+00:00"
+    }
+  }
+}

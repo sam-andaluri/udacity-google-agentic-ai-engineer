@@ -1,0 +1,4 @@
+The custom DecisionAgent compares the boolean equity result with the customer rating and policy minimum rating.
+It gives a fixed friendly message. It never gives internal ratios, minimum deposits, ratings, or policy text.
+An approval says that a loan officer will contact the customer shortly.
+A decline does not give a specific reason. The prototype never creates an actual loan.

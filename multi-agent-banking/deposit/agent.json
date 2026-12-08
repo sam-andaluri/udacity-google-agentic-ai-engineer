@@ -1,0 +1,35 @@
+{
+  "name": "deposit",
+  "url": "http://localhost:8001/a2a/deposit",
+  "version": "1.0.0",
+  "description": "Fictional Example National Bank deposit agent. Read-only classroom prototype.",
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "capabilities": {
+    "streaming": false
+  },
+  "skills": [
+    {
+      "id": "accounts",
+      "name": "Deposit account information",
+      "description": "List accounts, retrieve a named balance or recent transactions.",
+      "tags": [
+        "banking",
+        "deposit"
+      ]
+    },
+    {
+      "id": "minimum-balance",
+      "name": "Deposit threshold check",
+      "description": "Return only whether deposits strictly exceed a requested amount.",
+      "tags": [
+        "banking",
+        "deposit"
+      ]
+    }
+  ]
+}

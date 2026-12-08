@@ -1,0 +1,51 @@
+sources:
+  loan:
+    kind: mysql
+    host: ${MYSQL_HOST}
+    port: ${MYSQL_PORT:3306}
+    database: ${MYSQL_DATABASE:bank}
+    user: ${MYSQL_USER}
+    password: ${MYSQL_PASSWORD}
+tools:
+  list-loans:
+    kind: mysql-sql
+    source: loan
+    description: List existing loan types.
+    statement: |
+      SELECT loan_type FROM loans WHERE customer_id = 1 ORDER BY id;
+  get-loan-balance:
+    kind: mysql-sql
+    source: loan
+    description: Get the outstanding balance of a named loan.
+    parameters:
+      - name: loan_type
+        type: string
+        description: Existing loan type.
+    statement: |
+      SELECT loan_type, outstanding_balance FROM loans WHERE customer_id = 1 AND LOWER(loan_type) = LOWER(?);
+  get-loan-details:
+    kind: mysql-sql
+    source: loan
+    description: Get loan terms and details.
+    parameters:
+      - name: loan_type
+        type: string
+        description: Existing loan type.
+    statement: |
+      SELECT loan_type, origination_date, amount, terms, monthly_payment FROM loans WHERE customer_id = 1 AND LOWER(loan_type) = LOWER(?);
+  get-next-payment:
+    kind: mysql-sql
+    source: loan
+    description: Get the next scheduled payment date from the sample data.
+    parameters:
+      - name: loan_type
+        type: string
+        description: Existing loan type.
+    statement: |
+      SELECT loan_type, next_payment_date, monthly_payment FROM loans WHERE customer_id = 1 AND LOWER(loan_type) = LOWER(?);
+  get-outstanding-balance:
+    kind: mysql-sql
+    source: loan
+    description: Get total outstanding debt for an internal loan assessment.
+    statement: |
+      SELECT COALESCE(SUM(outstanding_balance), 0) AS outstanding_balance FROM loans WHERE customer_id = 1;

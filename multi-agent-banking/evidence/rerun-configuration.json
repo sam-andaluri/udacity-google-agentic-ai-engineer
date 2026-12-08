@@ -1,0 +1,90 @@
+{
+  "started_at": "2026-12-08T11:56:29.698997+00:00",
+  "model": "gemini-3.5-flash + gemini-3.1-pro-preview",
+  "location": "us + global",
+  "thinking_level": "LOW",
+  "include_thoughts": false,
+  "max_output_tokens": 4096,
+  "scenario_delay_seconds": 60,
+  "scenario_retries": 1,
+  "scenario_retry_delay_seconds": 180,
+  "model_http_attempts": 5,
+  "model_initial_retry_delay_seconds": 65,
+  "model_max_retry_delay_seconds": 90,
+  "a2a_timeout_seconds": 1200,
+  "per_stage_model_call_limit": 6,
+  "local_tests": 75,
+  "method_description": "Flash completed the first 28 messages. Its next scenario attempt exhausted five SDK attempts with provider quota errors. The initial client stopped before its 180-second scenario retry. ADK restarted on Pro, and the remaining three independent threads continued from the verified unchanged prefix with 60-second gaps. Completed multi-turn conversations and state were preserved in the checkpoint. The manager summary fix then reran only msg-014-1 and msg-015-1 on Pro after another server restart. Canonical result files select those two raw responses and preserve all 29 other responses unchanged. Earlier failed responses remain archived.",
+  "debt_stage": "Custom agent, exactly one Toolbox read, no model.",
+  "checkpoint": "evidence/flash-capacity-checkpoint",
+  "phases": [
+    {
+      "model": "gemini-3.5-flash",
+      "location": "us",
+      "message_ids": [
+        "msg-001-1",
+        "msg-002-1",
+        "msg-002-2",
+        "msg-003-1",
+        "msg-004-1",
+        "msg-005-1",
+        "msg-006-1",
+        "msg-007-1",
+        "msg-007-2",
+        "msg-008-1",
+        "msg-008-2",
+        "msg-009-1",
+        "msg-010-1",
+        "msg-011-1",
+        "msg-012-1",
+        "msg-013-1",
+        "msg-014-1",
+        "msg-015-1",
+        "msg-016-1",
+        "msg-017-1",
+        "msg-018-1",
+        "msg-019-1",
+        "msg-020-1",
+        "msg-021-1",
+        "msg-022-1",
+        "msg-023-1",
+        "msg-024-1",
+        "msg-025-1"
+      ]
+    },
+    {
+      "model": "gemini-3.1-pro-preview",
+      "location": "global",
+      "message_ids": [
+        "msg-026-1",
+        "msg-027-1",
+        "msg-028-1"
+      ],
+      "started_at": "2026-12-08T12:35:14.841815+00:00"
+    }
+  ],
+  "finished_at": "2026-12-08T12:39:59.184097+00:00",
+  "validation_scope": "Latest per-case evidence: 29 unchanged passing responses from the previous complete batch and two post-fix targeted reruns. This is not a fresh full 31-message run after the manager fix.",
+  "targeted_retests": [
+    {
+      "started_at": "2026-12-08T13:00:45.530155+00:00",
+      "model": "gemini-3.1-pro-preview",
+      "location": "global",
+      "thinking_level": "LOW",
+      "scenario_ids": [
+        "msg-014-1",
+        "msg-015-1"
+      ],
+      "delay_seconds": 60,
+      "scenario_retries": 1,
+      "retry_delay_seconds": 180,
+      "change": "Manager AgentTool consultations through RemoteA2aAgent retain control of summary and mixed requests. Existing sub-agent routing remains.",
+      "baseline": "evidence/before-summary-fix",
+      "env_changed": false,
+      "finished_at": "2026-12-08T13:08:32.766984+00:00",
+      "result": "2 PASS",
+      "local_tests": 75,
+      "supplementary_live_regressions": 4
+    }
+  ]
+}

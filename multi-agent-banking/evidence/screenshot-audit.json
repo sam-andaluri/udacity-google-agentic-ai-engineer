@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-08",
+  "viewport": {
+    "width": 352,
+    "height": 779
+  },
+  "viewport_override_used": false,
+  "retained_workflow_images": {
+    "files": [
+      "screenshots/loan-approval.jpg",
+      "screenshots/loan-rejection.jpg",
+      "screenshots/loan-approval-workflow.jpg",
+      "screenshots/loan-rejection-workflow.jpg"
+    ],
+    "source": "Earlier successful direct-loan web smoke conversations, retained unchanged because the current narrow pane cannot show both columns legibly."
+  },
+  "latest_response_images": [
+    {
+      "file": "screenshots/loan-approval-response.jpg",
+      "message_id": "msg-027-1",
+      "session_id": "565bc4a5-b0aa-44ae-83f1-bce470340a3f",
+      "model": "gemini-3.1-pro-preview",
+      "final_state_inspected": {
+        "status": "approved",
+        "amount": "100",
+        "customer_rating": "Good",
+        "required_deposits": "44.56",
+        "meets_minimum": true
+      },
+      "nonzero_horizontal_scroll_positions": [],
+      "full_customer_response_visible": true
+    },
+    {
+      "file": "screenshots/loan-rejection-response.jpg",
+      "message_id": "msg-028-1",
+      "session_id": "8b4aee32-59d1-422d-8e72-3fe60cf6efe2",
+      "model": "gemini-3.1-pro-preview",
+      "final_state_inspected": {
+        "status": "declined",
+        "amount": "10000",
+        "customer_rating": "Good",
+        "required_deposits": "321.83",
+        "meets_minimum": true
+      },
+      "nonzero_horizontal_scroll_positions": [],
+      "full_customer_response_visible": true
+    }
+  ],
+  "note": "Latest images show the full customer replies with the state drawer closed. Complete latest invocation state is in scenario-states.json. Earlier combined workflow/state images remain distinct from this batch."
+}

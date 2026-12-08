@@ -1,0 +1,3 @@
+http://localhost:8001/a2a/manager,What is my current balance on the vacation account?,msg-001-1,,thread-001
+http://localhost:8001/a2a/manager,How much do I have on deposit?,msg-003-1,,thread-003
+http://localhost:8001/a2a/manager,What services does this prototype bank offer?,msg-016-1,,thread-016

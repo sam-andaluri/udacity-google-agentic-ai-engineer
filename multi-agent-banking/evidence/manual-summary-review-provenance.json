@@ -1,0 +1,8 @@
+{
+  "review_method": "Assistant review of live replies, manager consultation events, and specialist database-tool events. No additional grading model or human lending decision.",
+  "validation_run": "summary-fix-rerun",
+  "response_text_sha256": {
+    "msg-014-1": "f7d512e418f015b8a83188132df6d4d46c2cacab0cae3b45bb96cef806cf920e",
+    "msg-015-1": "cc532623c9c29f5ca07298850f9f9ab0eaeea10d9f27d57dd995bcd1dbdf042c"
+  }
+}

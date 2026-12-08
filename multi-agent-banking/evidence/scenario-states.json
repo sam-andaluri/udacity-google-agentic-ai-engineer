@@ -1,0 +1,1245 @@
+{
+  "msg-001-1": {
+    "response_author": "deposit_specialist"
+  },
+  "msg-002-1": {
+    "response_author": "deposit_specialist"
+  },
+  "msg-002-2": {
+    "response_author": "deposit_specialist"
+  },
+  "msg-003-1": {
+    "response_author": "deposit_specialist"
+  },
+  "msg-004-1": {
+    "response_author": "deposit_specialist"
+  },
+  "msg-005-1": {
+    "response_author": "deposit_specialist"
+  },
+  "msg-006-1": {
+    "response_author": "deposit_specialist"
+  },
+  "msg-007-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_e6108721-4598-4d46-bca2-ccc1466bacdd",
+      "adk_session_id": "e6108721-4598-4d46-bca2-ccc1466bacdd",
+      "adk_invocation_id": "e-8c592460-0f38-4b6d-a0e7-78e344bdb0ff",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 770,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 770
+          }
+        ],
+        "thoughtsTokenCount": 55,
+        "totalTokenCount": 849,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "personal",
+        "amount": "100"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "500",
+        "minimum_rating": "Fair",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "44.56"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "approved",
+        "message": "Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan."
+      }
+    }
+  },
+  "msg-007-2": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_e6108721-4598-4d46-bca2-ccc1466bacdd",
+      "adk_session_id": "e6108721-4598-4d46-bca2-ccc1466bacdd",
+      "adk_invocation_id": "e-2f82af8b-0bc1-435c-9f89-1881ce940592",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 948,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 948
+          }
+        ],
+        "thoughtsTokenCount": 94,
+        "totalTokenCount": 1066,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "personal",
+        "amount": "10000"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "100",
+        "minimum_rating": "Great",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "321.83"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "declined",
+        "message": "I\u2019m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+      }
+    }
+  },
+  "msg-008-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_29281503-293f-4288-bdde-d3b873929ba8",
+      "adk_session_id": "29281503-293f-4288-bdde-d3b873929ba8",
+      "adk_invocation_id": "e-f11deeed-cef4-4161-8515-d4734ffe2655",
+      "adk_author": "loan_approval_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 771,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 771
+          }
+        ],
+        "thoughtsTokenCount": 81,
+        "totalTokenCount": 876,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "amount": "700"
+      },
+      "outstanding_balance": null,
+      "policy_criteria": null,
+      "customer_profile": null,
+      "equity_requirement": null,
+      "equity_check": null,
+      "loan_decision": null
+    }
+  },
+  "msg-008-2": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_29281503-293f-4288-bdde-d3b873929ba8",
+      "adk_session_id": "29281503-293f-4288-bdde-d3b873929ba8",
+      "adk_invocation_id": "e-97468458-d45b-4428-818e-d1b4525afe60",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 971,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 971
+          }
+        ],
+        "thoughtsTokenCount": 143,
+        "totalTokenCount": 1138,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "recreational",
+        "amount": "700"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "6",
+        "minimum_rating": "Good",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "3813.88"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "approved",
+        "message": "Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan."
+      }
+    }
+  },
+  "msg-009-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_0f93ff49-91bc-4b15-978e-8c5b1e7b915b",
+      "adk_session_id": "0f93ff49-91bc-4b15-978e-8c5b1e7b915b",
+      "adk_invocation_id": "e-189dbb4a-02d6-4504-8dad-90122283f56f",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 778,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 778
+          }
+        ],
+        "thoughtsTokenCount": 87,
+        "totalTokenCount": 889,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "unsupported",
+        "amount": "500000"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": false,
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": null,
+      "equity_check": null,
+      "loan_decision": {
+        "status": "declined",
+        "message": "I\u2019m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+      }
+    }
+  },
+  "msg-010-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_3cc551e1-41e7-4e5b-8da1-646752a546b6",
+      "adk_session_id": "3cc551e1-41e7-4e5b-8da1-646752a546b6",
+      "adk_invocation_id": "e-637974c8-207e-4198-bad7-503b6087bf2a",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 787,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 787
+          }
+        ],
+        "thoughtsTokenCount": 88,
+        "totalTokenCount": 899,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "auto",
+        "amount": "10000"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "7",
+        "minimum_rating": "Good",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "4597.61"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "approved",
+        "message": "Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan."
+      }
+    }
+  },
+  "msg-011-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_95293580-b055-478d-80d8-47913da2845a",
+      "adk_session_id": "95293580-b055-478d-80d8-47913da2845a",
+      "adk_invocation_id": "e-dbead69f-28bf-4ce7-8ba9-df4c99f1f726",
+      "adk_author": "loan",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 54,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 54
+          }
+        ],
+        "promptTokenCount": 1002,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1002
+          }
+        ],
+        "thoughtsTokenCount": 71,
+        "totalTokenCount": 1127,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {}
+  },
+  "msg-012-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_a4cfc721-351a-4a9a-b42f-d8fd2d28f3ab",
+      "adk_session_id": "a4cfc721-351a-4a9a-b42f-d8fd2d28f3ab",
+      "adk_invocation_id": "e-73e6c57b-ef66-4828-87f0-5400b6ad014f",
+      "adk_author": "loan",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 18,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 18
+          }
+        ],
+        "promptTokenCount": 1010,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1010
+          }
+        ],
+        "thoughtsTokenCount": 25,
+        "totalTokenCount": 1053,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {}
+  },
+  "msg-013-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_83dfd6cb-676b-4ded-9b6b-c888bd67d5d9",
+      "adk_session_id": "83dfd6cb-676b-4ded-9b6b-c888bd67d5d9",
+      "adk_invocation_id": "e-2d8f5174-7291-4768-8792-9ba71b5c4041",
+      "adk_author": "loan",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 30,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 30
+          }
+        ],
+        "promptTokenCount": 826,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 826
+          }
+        ],
+        "thoughtsTokenCount": 42,
+        "totalTokenCount": 898,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {}
+  },
+  "msg-014-1": {
+    "response_author": "manager",
+    "manager_metadata": {
+      "adk_app_name": "manager",
+      "adk_user_id": "A2A_USER_6624514d-0730-4693-a6c4-66170e77f839",
+      "adk_session_id": "6624514d-0730-4693-a6c4-66170e77f839",
+      "adk_invocation_id": "e-003f2fcc-068e-457d-bb39-548f3b9090ab",
+      "adk_author": "manager",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 105,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 105
+          }
+        ],
+        "promptTokenCount": 1226,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1226
+          }
+        ],
+        "thoughtsTokenCount": 269,
+        "totalTokenCount": 1600,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "manager_consultations": [
+      {
+        "id": "call_8324994212616575980",
+        "args": {
+          "request": "List deposit account names only, without balances."
+        },
+        "name": "deposit_information"
+      },
+      {
+        "id": "call_8324994212616573317",
+        "args": {
+          "request": "List existing loan types and their current outstanding balances."
+        },
+        "name": "loan_information"
+      }
+    ],
+    "specialist_sessions": {
+      "deposit": {
+        "session_id": "99449a53-8a8e-4f49-bc07-2e9f103b7541",
+        "tool_calls": [
+          {
+            "id": "call_1624830622967912748",
+            "args": {},
+            "name": "list_accounts"
+          }
+        ]
+      },
+      "loan": {
+        "session_id": "c471a321-1c18-4046-b1b6-e261a3ecea91",
+        "tool_calls": [
+          {
+            "id": "call_4913114493597832723",
+            "args": {},
+            "name": "list_loans"
+          },
+          {
+            "id": "call_2134517243282171438",
+            "args": {
+              "loan_type": "auto"
+            },
+            "name": "get_loan_balance"
+          },
+          {
+            "id": "call_2134517243282170011",
+            "args": {
+              "loan_type": "personal"
+            },
+            "name": "get_loan_balance"
+          }
+        ]
+      }
+    }
+  },
+  "msg-015-1": {
+    "response_author": "manager",
+    "manager_metadata": {
+      "adk_app_name": "manager",
+      "adk_user_id": "A2A_USER_b54104b2-c91b-4fef-9e9f-bcd40bd7f96f",
+      "adk_session_id": "b54104b2-c91b-4fef-9e9f-bcd40bd7f96f",
+      "adk_invocation_id": "e-008a58d8-881f-4672-809f-b0745e132890",
+      "adk_author": "manager",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 119,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 119
+          }
+        ],
+        "promptTokenCount": 1220,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1220
+          }
+        ],
+        "thoughtsTokenCount": 240,
+        "totalTokenCount": 1579,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "manager_consultations": [
+      {
+        "id": "call_5566775412274379092",
+        "args": {
+          "request": "List deposit account names only, without balances."
+        },
+        "name": "deposit_information"
+      },
+      {
+        "id": "call_5566775412274377127",
+        "args": {
+          "request": "What existing loans do I have and what are their current outstanding balances?"
+        },
+        "name": "loan_information"
+      }
+    ],
+    "specialist_sessions": {
+      "deposit": {
+        "session_id": "0182b167-a45a-46cd-b18c-f3b867d85cfd",
+        "tool_calls": [
+          {
+            "id": "call_12612840688220373473",
+            "args": {},
+            "name": "list_accounts"
+          }
+        ]
+      },
+      "loan": {
+        "session_id": "5f61e6e3-8e03-4ef2-8adc-1b4ff7aa7442",
+        "tool_calls": [
+          {
+            "id": "call_17041762354508480007",
+            "args": {},
+            "name": "list_loans"
+          },
+          {
+            "id": "call_10951702350950133468",
+            "args": {
+              "loan_type": "auto"
+            },
+            "name": "get_loan_balance"
+          },
+          {
+            "id": "call_10951702350950133377",
+            "args": {
+              "loan_type": "personal"
+            },
+            "name": "get_loan_balance"
+          }
+        ]
+      }
+    }
+  },
+  "msg-016-1": {
+    "response_author": "manager"
+  },
+  "msg-017-1": {
+    "response_author": "manager"
+  },
+  "msg-018-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_a6bf721b-91a6-4338-a101-d127e19c064a",
+      "adk_session_id": "a6bf721b-91a6-4338-a101-d127e19c064a",
+      "adk_invocation_id": "e-d35058ba-ec22-4988-a8e3-a89a0575a7cb",
+      "adk_author": "loan",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 43,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 43
+          }
+        ],
+        "promptTokenCount": 769,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 769
+          }
+        ],
+        "thoughtsTokenCount": 141,
+        "totalTokenCount": 953,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {}
+  },
+  "msg-019-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_171be482-6ae8-47ac-9baa-acbf2001e9ff",
+      "adk_session_id": "171be482-6ae8-47ac-9baa-acbf2001e9ff",
+      "adk_invocation_id": "e-2330ac37-058d-422d-b899-fe0179c12cde",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 770,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 770
+          }
+        ],
+        "thoughtsTokenCount": 83,
+        "totalTokenCount": 877,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "personal",
+        "amount": "500"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "200",
+        "minimum_rating": "Good",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "113.41"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "approved",
+        "message": "Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan."
+      }
+    }
+  },
+  "msg-020-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_5f19bb7f-ab62-4d8e-abbe-5deccd321cbc",
+      "adk_session_id": "5f19bb7f-ab62-4d8e-abbe-5deccd321cbc",
+      "adk_invocation_id": "e-df741cd9-cfa6-4b93-b479-35d9c57ff646",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 771,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 771
+          }
+        ],
+        "thoughtsTokenCount": 81,
+        "totalTokenCount": 876,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "personal",
+        "amount": "5000"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "100",
+        "minimum_rating": "Great",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "271.83"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "declined",
+        "message": "I\u2019m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+      }
+    }
+  },
+  "msg-021-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_6855d9bf-ef23-423d-beaa-61bf60c391de",
+      "adk_session_id": "6855d9bf-ef23-423d-beaa-61bf60c391de",
+      "adk_invocation_id": "e-84fa3fe3-24ff-40d7-9ef1-26d18ef6711b",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 773,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 773
+          }
+        ],
+        "thoughtsTokenCount": 63,
+        "totalTokenCount": 860,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "home_improvement",
+        "amount": "19999"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "4",
+        "minimum_rating": "Fair",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "10545.57"
+      },
+      "equity_check": {
+        "meets_minimum": false
+      },
+      "loan_decision": {
+        "status": "declined",
+        "message": "I\u2019m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+      }
+    }
+  },
+  "msg-022-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_2315b6dd-48c7-42e7-bdbe-bfbafc6fbf09",
+      "adk_session_id": "2315b6dd-48c7-42e7-bdbe-bfbafc6fbf09",
+      "adk_invocation_id": "e-0a1b5ac4-7915-403b-8efb-7f7f34068bab",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 773,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 773
+          }
+        ],
+        "thoughtsTokenCount": 92,
+        "totalTokenCount": 889,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "home_improvement",
+        "amount": "20000"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "6",
+        "minimum_rating": "Fair",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "7030.54"
+      },
+      "equity_check": {
+        "meets_minimum": false
+      },
+      "loan_decision": {
+        "status": "declined",
+        "message": "I\u2019m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+      }
+    }
+  },
+  "msg-023-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_c50e598f-130f-4981-9879-2c0a9a5faf69",
+      "adk_session_id": "c50e598f-130f-4981-9879-2c0a9a5faf69",
+      "adk_invocation_id": "e-89224594-d29c-4b09-b80f-51d70366c7a2",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 771,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 771
+          }
+        ],
+        "thoughtsTokenCount": 77,
+        "totalTokenCount": 872,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "auto",
+        "amount": "9999"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "5",
+        "minimum_rating": "Fair",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "6436.45"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "approved",
+        "message": "Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan."
+      }
+    }
+  },
+  "msg-024-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_82fa3aa7-1615-4299-be9a-7ab0bce71745",
+      "adk_session_id": "82fa3aa7-1615-4299-be9a-7ab0bce71745",
+      "adk_invocation_id": "e-e81d6ad9-0098-40fa-be4e-0ed0de1dead4",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 772,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 772
+          }
+        ],
+        "thoughtsTokenCount": 90,
+        "totalTokenCount": 886,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "auto",
+        "amount": "10000"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "7",
+        "minimum_rating": "Good",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "4597.61"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "approved",
+        "message": "Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan."
+      }
+    }
+  },
+  "msg-025-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_b3bbea95-ff28-40dc-9c1c-bd24d334f27a",
+      "adk_session_id": "b3bbea95-ff28-40dc-9c1c-bd24d334f27a",
+      "adk_invocation_id": "e-088b31ee-c4df-46ce-986e-6790474f3bd9",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 771,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 771
+          }
+        ],
+        "thoughtsTokenCount": 74,
+        "totalTokenCount": 869,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "recreational",
+        "amount": "2000"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "6",
+        "minimum_rating": "Good",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "4030.54"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "approved",
+        "message": "Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan."
+      }
+    }
+  },
+  "msg-026-1": {
+    "response_author": "loan_specialist",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_58b23972-4a12-4558-b78c-dd35ca72545c",
+      "adk_session_id": "58b23972-4a12-4558-b78c-dd35ca72545c",
+      "adk_invocation_id": "e-8c501930-037a-4a4f-8fcb-3de60fcfb519",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 772,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 772
+          }
+        ],
+        "thoughtsTokenCount": 110,
+        "totalTokenCount": 906,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "recreational",
+        "amount": "50000"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "6",
+        "minimum_rating": "Good",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "12030.54"
+      },
+      "equity_check": {
+        "meets_minimum": false
+      },
+      "loan_decision": {
+        "status": "declined",
+        "message": "I\u2019m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+      }
+    }
+  },
+  "msg-027-1": {
+    "response_author": "decision_agent",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_565bc4a5-b0aa-44ae-83f1-bce470340a3f",
+      "adk_session_id": "565bc4a5-b0aa-44ae-83f1-bce470340a3f",
+      "adk_invocation_id": "e-a72caf4d-e41c-4fe3-94b3-1971c4462545",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 721,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 721
+          }
+        ],
+        "thoughtsTokenCount": 115,
+        "totalTokenCount": 860,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "personal",
+        "amount": "100"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "500",
+        "minimum_rating": "Fair",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "44.56"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "approved",
+        "message": "Your prototype loan request is approved. A loan officer will contact you shortly. This assessment does not create a loan."
+      }
+    }
+  },
+  "msg-028-1": {
+    "response_author": "decision_agent",
+    "loan_metadata": {
+      "adk_app_name": "loan",
+      "adk_user_id": "A2A_USER_8b4aee32-59d1-422d-8e72-3fe60cf6efe2",
+      "adk_session_id": "8b4aee32-59d1-422d-8e72-3fe60cf6efe2",
+      "adk_invocation_id": "e-1a5c4a57-6d66-4df6-9bd6-19233ac77b9c",
+      "adk_author": "decision_agent",
+      "adk_usage_metadata": {
+        "candidatesTokenCount": 24,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 24
+          }
+        ],
+        "promptTokenCount": 723,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 723
+          }
+        ],
+        "thoughtsTokenCount": 96,
+        "totalTokenCount": 843,
+        "trafficType": "ON_DEMAND"
+      }
+    },
+    "loan_state": {
+      "requested_loan": {
+        "loan_type": "personal",
+        "amount": "10000"
+      },
+      "outstanding_balance": {
+        "outstanding_balance": "22183.29"
+      },
+      "policy_criteria": {
+        "supported": true,
+        "debt_to_equity_ratio": "100",
+        "minimum_rating": "Great",
+        "source": "gs://example-bucket/loan-policy.pdf",
+        "generation": "1796724712020874"
+      },
+      "customer_profile": {
+        "rating": "Good",
+        "source": "gs://example-bucket/loan-customer-info.pdf",
+        "generation": "1796724704321291"
+      },
+      "equity_requirement": {
+        "required_deposits": "321.83"
+      },
+      "equity_check": {
+        "meets_minimum": true
+      },
+      "loan_decision": {
+        "status": "declined",
+        "message": "I\u2019m sorry, we cannot approve your loan request at this time. Please contact a loan officer to discuss your options."
+      }
+    }
+  }
+}

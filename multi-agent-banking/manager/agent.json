@@ -1,0 +1,45 @@
+{
+  "name": "manager",
+  "url": "http://localhost:8001/a2a/manager",
+  "version": "1.0.0",
+  "description": "Fictional Example National Bank manager agent. Read-only classroom prototype.",
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "capabilities": {
+    "streaming": false
+  },
+  "skills": [
+    {
+      "id": "bank-information",
+      "name": "General bank information",
+      "description": "Answer general questions about this fictional bank.",
+      "tags": [
+        "banking",
+        "manager"
+      ]
+    },
+    {
+      "id": "routing",
+      "name": "Specialist routing",
+      "description": "Route deposit and loan requests to independent agents through A2A.",
+      "tags": [
+        "banking",
+        "manager"
+      ]
+    },
+    {
+      "id": "scoped-summary",
+      "name": "Scoped financial summaries",
+      "description": "Consult independent specialists through A2A and combine permitted facts without revealing combined deposit balances.",
+      "tags": [
+        "banking",
+        "summary",
+        "a2a"
+      ]
+    }
+  ]
+}

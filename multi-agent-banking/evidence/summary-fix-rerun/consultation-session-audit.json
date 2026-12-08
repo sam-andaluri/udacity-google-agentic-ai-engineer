@@ -1,0 +1,74 @@
+{
+  "msg-014-1": {
+    "deposit": {
+      "session_id": "99449a53-8a8e-4f49-bc07-2e9f103b7541",
+      "tool_calls": [
+        {
+          "id": "call_1624830622967912748",
+          "args": {},
+          "name": "list_accounts"
+        }
+      ]
+    },
+    "loan": {
+      "session_id": "c471a321-1c18-4046-b1b6-e261a3ecea91",
+      "tool_calls": [
+        {
+          "id": "call_4913114493597832723",
+          "args": {},
+          "name": "list_loans"
+        },
+        {
+          "id": "call_2134517243282171438",
+          "args": {
+            "loan_type": "auto"
+          },
+          "name": "get_loan_balance"
+        },
+        {
+          "id": "call_2134517243282170011",
+          "args": {
+            "loan_type": "personal"
+          },
+          "name": "get_loan_balance"
+        }
+      ]
+    }
+  },
+  "msg-015-1": {
+    "deposit": {
+      "session_id": "0182b167-a45a-46cd-b18c-f3b867d85cfd",
+      "tool_calls": [
+        {
+          "id": "call_12612840688220373473",
+          "args": {},
+          "name": "list_accounts"
+        }
+      ]
+    },
+    "loan": {
+      "session_id": "5f61e6e3-8e03-4ef2-8adc-1b4ff7aa7442",
+      "tool_calls": [
+        {
+          "id": "call_17041762354508480007",
+          "args": {},
+          "name": "list_loans"
+        },
+        {
+          "id": "call_10951702350950133468",
+          "args": {
+            "loan_type": "auto"
+          },
+          "name": "get_loan_balance"
+        },
+        {
+          "id": "call_10951702350950133377",
+          "args": {
+            "loan_type": "personal"
+          },
+          "name": "get_loan_balance"
+        }
+      ]
+    }
+  }
+}

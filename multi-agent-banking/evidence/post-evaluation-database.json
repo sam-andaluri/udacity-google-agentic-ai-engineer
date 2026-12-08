@@ -1,0 +1,11 @@
+{
+  "time": "2026-12-08T13:08:33.342267+00:00",
+  "counts": {
+    "accounts": 2,
+    "transactions": 6,
+    "loans": 2
+  },
+  "expected_counts_match": true,
+  "sample_balances_unchanged": true,
+  "method": "Direct Cloud SQL SELECT queries. No database writes."
+}

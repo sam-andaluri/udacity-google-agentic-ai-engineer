@@ -1,0 +1,237 @@
+{
+  "id": "c471a321-1c18-4046-b1b6-e261a3ecea91",
+  "appName": "loan",
+  "userId": "A2A_USER_c471a321-1c18-4046-b1b6-e261a3ecea91",
+  "state": {},
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "List existing loan types and their current outstanding balances."
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-3dc38330-d8f1-4025-89e0-63c51f45db4f",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "460b1b27-b292-44ed-922a-6e6fdd9e68cb",
+      "timestamp": 1796734871.429489
+    },
+    {
+      "modelVersion": "gemini-3.1-pro-preview",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_4913114493597832723",
+              "args": {},
+              "name": "list_loans"
+            },
+            "thoughtSignature": "AY89a1_re6XePWuBqchHuLYuQ4xCCLNvxHVM1YoyAj-mdRo4MYYO1-Dpu9VvEct7iBmpUv2YHCTq413YQ4GxvyL-PUmfPs6pleKcUWETsS34A6tlpCwpo33WKuSTh1fPJS84657yYXrGhU27DaNj-tOiFTWhyZH-bzrq4WRnLzWmvRvQo2nY9lQCRKjgj05cXQb-m-8QOHgwHOBPRaj-MXY4wBYrRJ_Be7Qm6_dJVsHbVlBv1PHff9iIYkgf-PJDCQnHqQ0oFOZxp0ramiqj1ezK7S2qWzkot2OH3t-iaABQ-fkvzMGI_6EJA5RWhz6ED8JdieS3ym3TkJVOiIRODroMQ8Xp9TJf4U5AWJnKysJTwjCx4L1DF4OB_grCwrQD2mncFuc0v-852vjpTJtIRBz7FZZQ3MA4fgpfJAQZBnlqp37DCLXXkdwBCkGIDzR4glMpN6ROGs1bi73j-hyd7MqYSObjYwzZMC60dtBdMDCTP3S8lI8SCebOTmGU1KlxGXUwsfk3nIzeqfsPxwxX18c71b8ZQovAl-uuGVHhb76RseQmM1nuoS_lee1kjY54XFNCM8SH6BCzoubrkHlCypn9u0XvExAtN1jI-SUhINdSIAnLMj1txpEdvxcMrAMuvsK3MmzC0Q=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 10,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10
+          }
+        ],
+        "promptTokenCount": 720,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 720
+          }
+        ],
+        "thoughtsTokenCount": 88,
+        "totalTokenCount": 818,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-3dc38330-d8f1-4025-89e0-63c51f45db4f",
+      "author": "loan",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "bfa45596-c677-48bf-91f7-d96cc89ca161",
+      "timestamp": 1796734871.430838
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_4913114493597832723",
+              "name": "list_loans",
+              "response": {
+                "result": "[{\"loan_type\":\"auto\"},{\"loan_type\":\"personal\"}]"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-3dc38330-d8f1-4025-89e0-63c51f45db4f",
+      "author": "loan",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "e192de48-4c2f-404a-8e81-39e5573c97c4",
+      "timestamp": 1796734886.181374
+    },
+    {
+      "modelVersion": "gemini-3.1-pro-preview",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_2134517243282171438",
+              "args": {
+                "loan_type": "auto"
+              },
+              "name": "get_loan_balance"
+            },
+            "thoughtSignature": "AY89a1_aIrCyzotgGh6fXIx9NXgc3Skhq4eyxYfBaqE8UMu7BTWio_OBV_KmlLTKOGMbwnC5-ZeN4LtYM450_s5jJnPJw8LN3sGmn72gSCgv5UwU63Xfiqc_VKcA9YNq1iFjff5-d57DtWxrOzEBkWksV7U6Lm-iuLXNIL9fq8Its8MpiImoxs-FK6PVMB8ziyOnnrWAWZ8fy87-CmMUOMF4qQFiPwPK35OrNbAYfD5FMQBxO9tpf6-vk0XpGPWuYwuZZlJK2t4jouUjHxhPB_MbHXb-SR8mJO57hUMkcZqncb6ibVXSg2-FjaeOrtJ-07IKrTobz6-drqIO6h4F_0hXf60FFXz3Fohh7w9fp1g93O9LhBuc5Yh4JTLxemrEyX_R_DGgG2HJLIa7Qemb0y2deE95t6NpiEdnvxrOkUw="
+          },
+          {
+            "functionCall": {
+              "id": "call_2134517243282170011",
+              "args": {
+                "loan_type": "personal"
+              },
+              "name": "get_loan_balance"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 40,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 40
+          }
+        ],
+        "promptTokenCount": 838,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 838
+          }
+        ],
+        "thoughtsTokenCount": 50,
+        "totalTokenCount": 928,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-3dc38330-d8f1-4025-89e0-63c51f45db4f",
+      "author": "loan",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "64a874da-b307-4be7-9d16-5cb3f1127c34",
+      "timestamp": 1796734886.184489
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_2134517243282171438",
+              "name": "get_loan_balance",
+              "response": {
+                "result": "[{\"loan_type\":\"auto\",\"outstanding_balance\":\"12024.04\"}]"
+              }
+            }
+          },
+          {
+            "functionResponse": {
+              "id": "call_2134517243282170011",
+              "name": "get_loan_balance",
+              "response": {
+                "result": "[{\"loan_type\":\"personal\",\"outstanding_balance\":\"10159.25\"}]"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-3dc38330-d8f1-4025-89e0-63c51f45db4f",
+      "author": "loan",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "25031a20-b133-4a44-9fc4-8220003432d9",
+      "timestamp": 1796734889.102282
+    },
+    {
+      "modelVersion": "gemini-3.1-pro-preview",
+      "content": {
+        "parts": [
+          {
+            "text": "Here are your existing loan types and their current outstanding balances:\n\n*   **Auto Loan:** $12,024.04\n*   **Personal Loan:** $10,159.25",
+            "thoughtSignature": "AY89a1-BSC4nndRe-qDOrCvkUu6LmMFm72gRM13gFpA0-DD5gZCm1aJR39g2HmHI4JfDIl15xgBwWQmHSjFIaA44xIJVTFyOCM_xralrz13kHeWgV8Fa94LZjvLI7RQo0G-tbwn3mTeXNIMoOZ8MDnUuHrI6elZe3OJQY8JYMWdqApmN-YqFS_lvS28RbHqvN1KM-ZMJm2YI_bYzVbxdxEgpxuYsRJgrWQDWTCGtxb7Npymfso73CeX_PMP8sVJY72ErHFwuEtvqlUh0Pr5j8KoJAMcVQ_cf27WigLyhz4R2zgeYjElCGLuqIqoSyf41WsYPWkjtnioLJptc8GbGPXI6GsF0czYWZU2_tE1gXBJB4Ikunts0-el0Y0Hs_zwl0A=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 46,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 46
+          }
+        ],
+        "promptTokenCount": 978,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 978
+          }
+        ],
+        "thoughtsTokenCount": 57,
+        "totalTokenCount": 1081,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-3dc38330-d8f1-4025-89e0-63c51f45db4f",
+      "author": "loan",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "5083acdf-4bdb-438a-8ee2-2f7fd4d44a3c",
+      "timestamp": 1796734889.176761
+    }
+  ],
+  "lastUpdateTime": 1796734889.176761
+}

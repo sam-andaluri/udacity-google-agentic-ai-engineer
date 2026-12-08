@@ -1,0 +1,35 @@
+{
+  "name": "loan",
+  "url": "http://localhost:8001/a2a/loan",
+  "version": "1.0.0",
+  "description": "Fictional Example National Bank loan agent. Read-only classroom prototype.",
+  "defaultInputModes": [
+    "text/plain"
+  ],
+  "defaultOutputModes": [
+    "text/plain"
+  ],
+  "capabilities": {
+    "streaming": false
+  },
+  "skills": [
+    {
+      "id": "loan-information",
+      "name": "Existing loans",
+      "description": "Retrieve outstanding balances, terms, and payment dates.",
+      "tags": [
+        "banking",
+        "loan"
+      ]
+    },
+    {
+      "id": "loan-approval",
+      "name": "New loan assessment",
+      "description": "Evaluate a prototype loan request with independent policy, profile, and A2A equity checks.",
+      "tags": [
+        "banking",
+        "loan"
+      ]
+    }
+  ]
+}

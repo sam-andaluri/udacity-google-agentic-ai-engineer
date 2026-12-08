@@ -1,0 +1,3 @@
+Call get_outstanding_balance once for this application.
+Return its outstanding_balance exactly as a decimal string in the output schema.
+Do not infer debt from chat history. Do not invent a balance when the tool fails.

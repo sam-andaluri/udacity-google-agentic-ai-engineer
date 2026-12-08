@@ -1,0 +1,132 @@
+{
+  "deposit": {
+    "http_status": 200,
+    "card": {
+      "capabilities": {
+        "streaming": false
+      },
+      "defaultInputModes": [
+        "text/plain"
+      ],
+      "defaultOutputModes": [
+        "text/plain"
+      ],
+      "description": "Fictional Example National Bank deposit agent. Read-only classroom prototype.",
+      "name": "deposit",
+      "preferredTransport": "JSONRPC",
+      "protocolVersion": "0.3.0",
+      "skills": [
+        {
+          "description": "List accounts, retrieve a named balance or recent transactions.",
+          "id": "accounts",
+          "name": "Deposit account information",
+          "tags": [
+            "banking",
+            "deposit"
+          ]
+        },
+        {
+          "description": "Return only whether deposits strictly exceed a requested amount.",
+          "id": "minimum-balance",
+          "name": "Deposit threshold check",
+          "tags": [
+            "banking",
+            "deposit"
+          ]
+        }
+      ],
+      "url": "http://localhost:8001/a2a/deposit",
+      "version": "1.0.0"
+    }
+  },
+  "loan": {
+    "http_status": 200,
+    "card": {
+      "capabilities": {
+        "streaming": false
+      },
+      "defaultInputModes": [
+        "text/plain"
+      ],
+      "defaultOutputModes": [
+        "text/plain"
+      ],
+      "description": "Fictional Example National Bank loan agent. Read-only classroom prototype.",
+      "name": "loan",
+      "preferredTransport": "JSONRPC",
+      "protocolVersion": "0.3.0",
+      "skills": [
+        {
+          "description": "Retrieve outstanding balances, terms, and payment dates.",
+          "id": "loan-information",
+          "name": "Existing loans",
+          "tags": [
+            "banking",
+            "loan"
+          ]
+        },
+        {
+          "description": "Evaluate a prototype loan request with independent policy, profile, and A2A equity checks.",
+          "id": "loan-approval",
+          "name": "New loan assessment",
+          "tags": [
+            "banking",
+            "loan"
+          ]
+        }
+      ],
+      "url": "http://localhost:8001/a2a/loan",
+      "version": "1.0.0"
+    }
+  },
+  "manager": {
+    "http_status": 200,
+    "card": {
+      "capabilities": {
+        "streaming": false
+      },
+      "defaultInputModes": [
+        "text/plain"
+      ],
+      "defaultOutputModes": [
+        "text/plain"
+      ],
+      "description": "Fictional Example National Bank manager agent. Read-only classroom prototype.",
+      "name": "manager",
+      "preferredTransport": "JSONRPC",
+      "protocolVersion": "0.3.0",
+      "skills": [
+        {
+          "description": "Answer general questions about this fictional bank.",
+          "id": "bank-information",
+          "name": "General bank information",
+          "tags": [
+            "banking",
+            "manager"
+          ]
+        },
+        {
+          "description": "Route deposit and loan requests to independent agents through A2A.",
+          "id": "routing",
+          "name": "Specialist routing",
+          "tags": [
+            "banking",
+            "manager"
+          ]
+        },
+        {
+          "description": "Consult independent specialists through A2A and combine permitted facts without revealing combined deposit balances.",
+          "id": "scoped-summary",
+          "name": "Scoped financial summaries",
+          "tags": [
+            "banking",
+            "summary",
+            "a2a"
+          ]
+        }
+      ],
+      "url": "http://localhost:8001/a2a/manager",
+      "version": "1.0.0"
+    }
+  }
+}

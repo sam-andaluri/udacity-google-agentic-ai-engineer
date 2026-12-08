@@ -1,0 +1,164 @@
+{
+  "id": "b54104b2-c91b-4fef-9e9f-bcd40bd7f96f",
+  "appName": "manager",
+  "userId": "A2A_USER_b54104b2-c91b-4fef-9e9f-bcd40bd7f96f",
+  "state": {},
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "What is the total balance across all my accounts and what loans do I have?"
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-008a58d8-881f-4672-809f-b0745e132890",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "6b5610ad-9a86-4819-ba1e-f54f128f40bd",
+      "timestamp": 1796734957.620117
+    },
+    {
+      "modelVersion": "gemini-3.1-pro-preview",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_5566775412274379092",
+              "args": {
+                "request": "List deposit account names only, without balances."
+              },
+              "name": "deposit_information"
+            },
+            "thoughtSignature": "AY89a1-A06I74U9yW7fxgnY-3juHa5W9oB-a9MdactxklxJVyDcyhi5dovrz-yhAMjh_KT3aJBwH2si2JOSe9s1BTBoBWi0XQfxQlwDfGT6QD1b3CyeFaZtOOaACULnpburZGbWiLCCPdLZ6fv2lcPt89Tyfr-R4292edK3o85a-gdVmMn5WdcBVOO9b6_t3Hkewzeos0F3NeOdWX_wnKaEkj5RGa15-5LYn6qpFVLVCUERwtKnMb9jDqFiKT-049oLoP1bpO7mawtImOFd02OgTQIDjOa0MrKKSqvvrkiddgsErYSzfXZTpLAiaibfCWHgtD7xdOrknLvp2L0_wFq77lw61N3EE32krU5Tqy-IrDu0X08kZYpRkOQ-Hir5YWK5nuWanW4uQYpd9DFUzqKqUp9t-4g_6a9ZtlYEnBIMXQsyRR9ooJIdTALDfb-geR2FNiKswGOZv8tjb3dilwwECN7XjD9cSZPhMeIhL3UpcnlLio9xWf4Qq12ASwqHQUCf3N7PRJCyGL-3ZP6fF8xFIMng-MTC0fPPIalMKS7WkZpcD0CQtpnHE9vipdE1hBb-dBDhDh-6Mveek1IyxbS3crLwNlpR9BcuHyyzWzrmAwXuxqhtxj6qzy_an-np3bb2Y1jITWT-xLbQWW0o74MFO3OzDH3PXgjQ8J-iM17N4k734S2nHD7yNqgj-tf20fn7lVFiP4JWr9KG9IEGQ7lxmVEUMnlYN-VAZ_f8OMqeQXpXEx_dZ5pR3cHjPdrY72UODRkMYky9eONYxA9_pJ73l1I7Bh7_30RGPFvaDu0UE-H4uZToWy4yUq8Sm6r92mGWBoMVyA_ftrdnrGHmMcUoEFlI9VPga8StKXs4YeJnm7_RJPp1GMauWUV0ZPHNzpbBZjDVe4Vf23JK1iI3NonjY4ejdJayemgkO4HMgpJdrf9X0LT6ZFZUrmRR06QDgLGYkzf0-ZHfdbdykH9yqT9K_XfBzYPQr_QEWoUEJkE53Jy2Ng-uzRdzXVB7MuqojrOmy6RAoxSWefaGiZCrv8TnNjUXkTqBH-p-2Y9xYufB4GO09IupfQIEuqaZL17TwzzmQ0KN7w_LX0ciAPMvwSvA0hJh3ZHw6WTRNbtJm4op9Jh7GbEFlRDHTBJAkYakwRVU="
+          },
+          {
+            "functionCall": {
+              "id": "call_5566775412274377127",
+              "args": {
+                "request": "What existing loans do I have and what are their current outstanding balances?"
+              },
+              "name": "loan_information"
+            }
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 53,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 53
+          }
+        ],
+        "promptTokenCount": 921,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 921
+          }
+        ],
+        "thoughtsTokenCount": 169,
+        "totalTokenCount": 1143,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-008a58d8-881f-4672-809f-b0745e132890",
+      "author": "manager",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "75b9e700-e33c-4e09-8929-69752da92e84",
+      "timestamp": 1796734957.622649
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_5566775412274379092",
+              "name": "deposit_information",
+              "response": {
+                "result": "The deposit accounts you have are:\n- vacation\n- primary"
+              }
+            }
+          },
+          {
+            "functionResponse": {
+              "id": "call_5566775412274377127",
+              "name": "loan_information",
+              "response": {
+                "result": "You currently have two existing loans with the following outstanding balances:\n\n*   **Auto Loan:** $12,024.04\n*   **Personal Loan:** $10,159.25\n\nLet me know if you need any more details about either of these loans!"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-008a58d8-881f-4672-809f-b0745e132890",
+      "author": "manager",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "4d684b67-9970-4ffa-b7d8-5ccbe920ee47",
+      "timestamp": 1796734967.612546
+    },
+    {
+      "modelVersion": "gemini-3.1-pro-preview",
+      "content": {
+        "parts": [
+          {
+            "text": "I cannot provide a combined total balance across all of your deposit accounts for security and privacy reasons. However, I can confirm that you have the following deposit accounts:\n\n*   **primary**\n*   **vacation**\n\nIf you would like to know the specific balance for one of these named accounts, please feel free to ask!\n\nRegarding your loans, you currently have two existing loans with the following outstanding balances:\n*   **Auto Loan:** $12,024.04\n*   **Personal Loan:** $10,159.25",
+            "thoughtSignature": "AY89a18ytc6fah4d3-rVRZhEC1p14LaWDXmMkeLSFtY_MVFLvmPcCMVzTD47tYGkGxZyPE2uNSD4ypUim6V4rQUgoM5L-Lam9H2Zm7KdRTkohYRu_S-42WMJkrBGqJE1WaF0-1bd4nRzx6hQ01WRcO1F1fw3SRxAx8g4S6cepJsUopUG_FeGYTwLKhlTn12m8XbJCA1Qa5yq1AiATe9C5MAFLx3vWXujj-99g_miekJa71KvzIdmjd7LsypOM3NOzkRnHzDAyc00D_PPD86zFP8BhAZ5QRXt41q4NqIppk1UVXEVCpyqLLHlgP8YDdT_s5ZL-zu7f9HOGeBkGKV8Pxe7V3wdgGtPmxyU6fBy4lr_-XlqISXRF6tucqIjvrBZ0Q7JSRHQeG5K7YxpHnBquln37PYX_uKXj3CBk6Cy6mnmHR-doiEjMQrkjWGEd_ifzmWr_CASgDKUwbmeBmZgPEVUOHEQ-OGHNEsbIaMnTbJ5mNs2H2FEfWrv8xPZmyhN4cYn1aGNLVw9XpXP0jO-O1o2hzBbvU6z0Qx_ym9cn1Pfpp7OPOeDN53JMNVmAiPR8RNvwGFeT6x-RSm7_3AFksuAEeJgSN-pNQaMwd0tN5e5iPxOF9ESNNco9VMpr176JBFAw9BM98PrqeFhfZc-isP2zHDl76H1pRxSMLKJPFZWcAQfULTJXtNBu7mqUqkcUpI-dWByEOZQPKtZ9gzocHJ5D8aMK6gK2kE30qSHXCQbwF2aLGhuSoUvm7Y3JfRieS4ZMyYVUs0rGhcJCpYUFqw__xsFrkz_WltjnxdUEh2HbWjF76B3MFLVWpXmv9qEuffzY5frtIAnv5MJsUtJH8s9dbvvmygE1m3_XQrnjobS5ePcYYxml-Nrw0HNbE8KyUdVbQEFfGf343Zan2SHHI1ujODFDd7EEMS0r59zgDbc6Th6L2TYigZTXfhN3V7r4jdG0jDoPMzdsoDM7lW1Z8zV3r4jwPzvkPMeo2zxgspwiD3RYZ_Sk5C8xCKTHq2IHy0aFMVpe-Ol4ZLyRqE2VHiJtGGz4XQ02IKaGAFvi5L8HRAEBCFkLQnBuM5iSZ-IbpIEqCocKFkCAFDOOOxDnWmV-DN6QVIL_Wh3JBt8RYzPcxrE7CzO1vU0ILsAIPWO22NbBAYQogG-jQMsZyOJP50mlZhgqJaSYNCcjPzxLRoRMk5xCTPBHRdSTHjfbdCPdEV2E2cZVr51G7u_ZaLU0gI7bOeUWIg3yYIPUNEQ7Fcw_y_2unloYJBoFw-70iv1Jel-63yXdK2MpaZBaizi9hBnOkdgWJhVBgj31km-8q7jM_BO6GvbS_QjbMHcFjrym2Q-unNplZ_V6HnS36-qcx_iL4yaY_wtXTBq58MjhZSxOW3hTHJ_GkXn"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 119,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 119
+          }
+        ],
+        "promptTokenCount": 1220,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1220
+          }
+        ],
+        "thoughtsTokenCount": 240,
+        "totalTokenCount": 1579,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-008a58d8-881f-4672-809f-b0745e132890",
+      "author": "manager",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "68566741-0519-4b2b-916c-98f4b4fd21eb",
+      "timestamp": 1796734981.906683
+    }
+  ],
+  "lastUpdateTime": 1796734981.906683
+}

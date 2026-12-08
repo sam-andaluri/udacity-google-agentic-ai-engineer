@@ -1,0 +1,144 @@
+{
+  "id": "99449a53-8a8e-4f49-bc07-2e9f103b7541",
+  "appName": "deposit",
+  "userId": "A2A_USER_99449a53-8a8e-4f49-bc07-2e9f103b7541",
+  "state": {},
+  "events": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "List deposit account names only, without balances."
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-69fc2421-e21c-4a33-a43b-566a855b39b9",
+      "author": "user",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "c34601b8-22f4-438d-9a70-1ed7dd27ff1e",
+      "timestamp": 1796734871.31415
+    },
+    {
+      "modelVersion": "gemini-3.1-pro-preview",
+      "content": {
+        "parts": [
+          {
+            "functionCall": {
+              "id": "call_1624830622967912748",
+              "args": {},
+              "name": "list_accounts"
+            },
+            "thoughtSignature": "AY89a1-wzt_JnF-cSJMG4WvSlnypfT3MQUekgO3ZgPX6P_Mg9JrwYhF4UukH_cDRm1TIEKbsDadbGnsscR7i_SpF20u_VKVeTiGpyPw1GUkY3TDUZl_7W6c0wJikZOj5k4LBrNY2akm5Ur5t7YRJHR2pbpBi7HhajqXevXJifC58N0ZXJ6lNaQdR05ArAFKxRbEIBX5HuWSm-T3RVmMdQl9zuv0eolrMSXxqJfJWNxgSG6drwurZlKxQGhjz0mAwyiTN3G9iLaAg2caLvvfEsOlV--Uvo6bX6Nyxl_f0zx7g1GaRw4pGd6RcM1Ggf8GfLmTAYtx3iZm8WJrrZ3Rd9S8oLKdSvrcwDI6sECEyslwRpvwOhy8dbY92RrCbdemTzOJzIgwNaS8BzxyaU-71wKVExHq8Ls4hiRIbXcZwTsZrHh0rcEmQdH6zJsPlWaEdRhZqNKeuY79q3FiZzpuReLEKxYWXa2gMrxHGQ4NFBP_o6dj08OD_mNgdHEN2HHF1_cD741bfFN8S_DFpg6k3PCYbhyGCXNoEgUjApkXyxaK3iVnmh3TdF8tvyGJsWJ1Kodxh4jKZ_GAoxq8s8ZJhvvsZlEcxD25OEkrDd1bJYCassX3nOH89qfRjuiNvKU0ll_LJQ7nekLbxcYALKAZKrPGUzw=="
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 10,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 10
+          }
+        ],
+        "promptTokenCount": 536,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 536
+          }
+        ],
+        "thoughtsTokenCount": 87,
+        "totalTokenCount": 633,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-69fc2421-e21c-4a33-a43b-566a855b39b9",
+      "author": "deposit",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "longRunningToolIds": [],
+      "id": "eaed8536-e4d6-4645-b8d8-e79b0892fec0",
+      "timestamp": 1796734871.31529
+    },
+    {
+      "content": {
+        "parts": [
+          {
+            "functionResponse": {
+              "id": "call_1624830622967912748",
+              "name": "list_accounts",
+              "response": {
+                "result": "[{\"account_type\":\"vacation\"},{\"account_type\":\"primary\"}]"
+              }
+            }
+          }
+        ],
+        "role": "user"
+      },
+      "invocationId": "e-69fc2421-e21c-4a33-a43b-566a855b39b9",
+      "author": "deposit",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "8ca2532f-9986-49bf-bd02-848c2395a7d6",
+      "timestamp": 1796734875.718924
+    },
+    {
+      "modelVersion": "gemini-3.1-pro-preview",
+      "content": {
+        "parts": [
+          {
+            "text": "Here are your deposit account names:\n* Vacation\n* Primary",
+            "thoughtSignature": "AY89a18DKzYcxWDdI5jOxArlMQRnEqLCgcwPI_1DwINnFT1mOkCZNVuqqjDvv8F3HeGDysjC-C_9WrIEzW3EqVpcD1R2bTFdef2ZZcKSmpgZamxICtvPHXcm0x9Q8b-MzJ0o7gnGcYp9rzztS8n-8uA-zLVoYvitt465q_xIws-qiFf34X7eIguZrvJRSyn8TWTD0BkYhmwfGmd8UegFDmMS8BEXeXXR9B8FyQ4ZYOitZJ6Zf91Ail9OYDsaRdgY_WS3W2-x90caMDvPvuceHvODQSesjYirpkzI9Px7T7XgorULE_NMWEs9UuyCGmyoBFdEinmXGwiQ8HxURfOARcS_tbsZ2xDPNzIBtw6jKlYKynlBw-jwIwsJ7Qc9d6gvN10ipxTBlVNKJduqIswY-1IBV7JqaAEUmVnS6Dxp4dS99EiZWBIPuHtYUE7tzkM4N8ujR_wB008pcq-Mz01K3fmwSSDOEn0ODJB9Vm8Bj6dZJhmSq6yiEbTW4xQLxPA8MsotG2z-KfVHgdx9A_hrlWXlIhm4gDrMPa6NhIgJwWNRhaaqVWfSagPXA7uRmUKE6wOaj3tpi1odpu4M_OdE9L6U3nER_wDAw2Bm0K64Wz8CYmdkixFfg7oSHPgwgMbZNcU--vqiuYUJKFypPpKR6ivn"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "usageMetadata": {
+        "candidatesTokenCount": 13,
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 13
+          }
+        ],
+        "promptTokenCount": 654,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 654
+          }
+        ],
+        "thoughtsTokenCount": 87,
+        "totalTokenCount": 754,
+        "trafficType": "ON_DEMAND"
+      },
+      "invocationId": "e-69fc2421-e21c-4a33-a43b-566a855b39b9",
+      "author": "deposit",
+      "actions": {
+        "stateDelta": {},
+        "artifactDelta": {},
+        "requestedAuthConfigs": {},
+        "requestedToolConfirmations": {}
+      },
+      "id": "2c198c09-befc-4355-b888-2fc44853ab84",
+      "timestamp": 1796734875.720883
+    }
+  ],
+  "lastUpdateTime": 1796734875.720883
+}
